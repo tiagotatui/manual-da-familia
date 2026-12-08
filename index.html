@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual da Família</title>
+<meta name="claude:search" content="Site do Manual da Família de um colégio adventista, com todas as orientações para pais e responsáveis. As famílias pesquisam por palavra, filtram por categoria e abrem cada tema, como horários, uniforme, avaliação e cantina. Visual azul-marinho e dourado, com faixa de abertura e cartões de tópicos. Funciona como um guia do responsável ou regimento escolar consultável.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: acolhedor e institucional, como a secretaria que atende bem
+   IDEA: o manual impresso virou um balcão de informações que responde na hora
+   PICTURE: faixa azul-marinho com circuitos dourados e a busca grande no centro
+   COLOUR and TYPE: azul-marinho do colégio, dourado da capa, branco; Montserrat pesada + Nunito Sans
+   LAYOUT: abertura com busca, atalhos, categorias, cartões; cada tema abre numa folha */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6fb,#081430);--card:light-dark(#fff,#0f1f45);--ink:light-dark(#0d1b3d,#e8edf8);--mute:light-dark(#55627f,#9fb0d3);--navy:#0c2357;--navy2:#13337a;--gold:#f3c231;--line:light-dark(#dfe5f1,#1f3266);--soft:light-dark(#eaf0fb,#132a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;border-bottom:1px solid #ffffff1a}
+.top .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.mark{width:36px;height:36px;border-radius:10px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font:900 18px Montserrat,sans-serif;flex:none}
+.brand{font:800 14px/1.15 Montserrat,sans-serif}
+.brand small{display:block;font:600 12px "Nunito Sans",sans-serif;opacity:.75}
+.top nav{margin-left:auto;display:flex;gap:6px}
+.top nav a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 12px;border-radius:10px}
+.top nav a:hover{background:#ffffff14}
+@media(max-width:640px){.top nav{display:none}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <div class="mark" aria-hidden="true">A</div>
+    <div class="brand">Colégio Adventista do Paraná<small>Manual da Família <span class="ano">2026</span></small></div>
+    <nav aria-label="Atalhos"><a href="#temas">Temas</a><a href="#contatos">Contatos</a></nav>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;background:radial-gradient(120% 90% at 85% 10%,#1d4aa8 0,var(--navy) 55%,#071636 100%);color:#fff;overflow:hidden}
+.hero svg.circ{position:absolute;inset:0;width:100%;height:100%;opacity:.5;pointer-events:none}
+.hero .wrap{position:relative;padding-top:clamp(36px,6vw,80px);padding-bottom:clamp(40px,6vw,76px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hphoto{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3.4;box-shadow:0 30px 60px #0008;border:3px solid #f3c23199;transform:rotate(1.5deg)}
+.hphoto img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.hphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#0c235799)}
+.hphoto span{position:absolute;left:16px;bottom:14px;z-index:1;color:#fff;font:800 15px Montserrat,sans-serif}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hphoto{order:-1;aspect-ratio:16/9;transform:none;border-radius:20px}}
+.kicker{display:inline-block;background:#ffffff17;border:1px solid #ffffff2e;padding:6px 14px;border-radius:99px;font-weight:700;font-size:14px}
+.hero h1{margin:18px 0 6px;font-weight:900;font-size:clamp(40px,8vw,84px);line-height:.98;letter-spacing:-.01em}
+.hero h1 span{display:block;color:var(--gold);-webkit-text-stroke:1px #fff3}
+.hero p.lead{max-width:640px;font-size:clamp(16px,2vw,19px);opacity:.92;margin:14px 0 26px}
+.search{position:relative;max-width:720px}
+.search input{width:100%;height:64px;border-radius:18px;border:0;padding:0 56px 0 58px;font:600 18px "Nunito Sans",sans-serif;color:#0d1b3d;background:#fff;box-shadow:0 18px 40px #0007,0 0 0 4px #f3c23155}
+.search input::placeholder{color:#6b7896}
+.search svg{position:absolute;left:20px;top:21px;width:22px;height:22px;color:var(--navy)}
+.search button{position:absolute;right:10px;top:12px;width:40px;height:40px;border:0;border-radius:12px;background:var(--soft);color:var(--navy);display:none}
+.search.has button{display:block}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.quick button{border:1px solid #ffffff38;background:#ffffff12;color:#fff;border-radius:99px;padding:10px 16px;font-weight:700;font-size:15px;min-height:44px}
+.quick button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+</style>
+<section class="hero">
+  <svg class="circ" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f3c231" stop-opacity="0"/><stop offset="1" stop-color="#f3c231" stop-opacity=".9"/></linearGradient></defs>
+    <g fill="none" stroke="url(#g)" stroke-width="1.6">
+      <path d="M640 60h160l40 40h200l40-40h120"/><path d="M700 140h120l40 40h140l30 30h170"/>
+      <path d="M760 250h90l40-40h110l40 40h160"/><path d="M820 330h150l40 40h230"/>
+      <path d="M680 420h200l40-40h120l40 40h120"/>
+    </g>
+    <g fill="#f3c231"><circle cx="640" cy="60" r="4"/><circle cx="700" cy="140" r="4"/><circle cx="760" cy="250" r="4"/><circle cx="820" cy="330" r="4"/><circle cx="680" cy="420" r="4"/><circle cx="1040" cy="100" r="3"/><circle cx="1000" cy="180" r="3"/><circle cx="1010" cy="210" r="3"/><circle cx="1010" cy="370" r="3"/><circle cx="1040" cy="380" r="3"/></g>
+    <g fill="#fff" opacity=".7"><circle cx="960" cy="40" r="1.6"/><circle cx="1110" cy="230" r="1.4"/><circle cx="900" cy="290" r="1.2"/><circle cx="1150" cy="440" r="1.6"/><circle cx="560" cy="470" r="1.2"/></g>
+  </svg>
+  <div class="wrap">
+    <div class="htext">
+    <span class="kicker">Ano letivo <span class="ano">2026</span></span>
+    <h1>Manual da <span>Família</span></h1>
+    <p class="lead">Tudo o que você precisa saber sobre a vida escolar do seu filho, num só lugar. Pesquise por uma palavra ou escolha um tema.</p>
+    <div class="search" id="sbox">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" autocomplete="off" placeholder="Ex.: uniforme, atraso, cantina, recuperação" aria-label="Pesquisar no manual">
+      <button id="clr" aria-label="Limpar busca">✕</button>
+    </div>
+    <div class="quick" id="quick"></div>
+    </div>
+    <figure class="hphoto" style="margin:0"><img src="img/hero.webp" alt="Estudantes do Colégio Adventista do Paraná"><span>#MuitoAlémdoEnsino</span></figure>
+  </div>
+</section>
+
+<style>
+.cats{position:sticky;top:60px;z-index:15;background:var(--bg);border-bottom:1px solid var(--line)}
+.cats .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:12px;padding-bottom:12px;scrollbar-width:none}
+.cats button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:9px 16px;font-weight:700;font-size:15px;min-height:44px;white-space:nowrap}
+.cats button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+@media(max-width:900px){.cats{position:static}}
+.main{padding:28px 0 56px}
+.status{color:var(--mute);font-weight:600;margin:0 0 18px}
+.grp{margin:0 0 34px}
+.grp h2{font-size:22px;font-weight:800;display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.grp h2 i{white-space:nowrap;font-style:normal;font-size:13px;font-weight:700;color:var(--mute);font-family:"Nunito Sans",sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+.card{display:flex;flex-direction:column;text-align:left;width:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:0;overflow:hidden;transition:transform .15s,box-shadow .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px #0c235718;border-color:var(--gold)}
+.ic{flex:none;width:42px;height:42px;border-radius:12px;background:var(--soft);color:light-dark(var(--navy),var(--gold));display:grid;place-items:center}
+.ic svg{width:22px;height:22px}
+.th{position:relative;aspect-ratio:16/10;width:100%;overflow:hidden;background:var(--soft)}
+.th img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block;transition:transform .3s}
+.card:hover .th img{transform:scale(1.04)}
+.fb{width:100%;height:100%;display:grid;place-items:center;color:var(--gold);background:radial-gradient(circle at 80% 15%,#ffffff22 0 18%,transparent 19%),radial-gradient(circle at 10% 90%,#ffffff14 0 22%,transparent 23%),linear-gradient(135deg,var(--g1),var(--g2))}
+.fb svg{width:30%;max-width:76px;height:auto;filter:drop-shadow(0 6px 12px #0005)}
+.cb{padding:12px 14px 15px}
+.card b{display:block;font:800 16px/1.25 Montserrat,sans-serif}
+.card span{display:block;color:var(--mute);font-size:14px;line-height:1.45;margin-top:4px}
+.card mark{background:#f3c23166;color:inherit;border-radius:3px;padding:0 2px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cb{padding:10px 11px 12px}.card b{font-size:14px}#list:not(.q) .card span{display:none}#list.q .grid{grid-template-columns:minmax(0,1fr)}}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:28px;text-align:center;color:var(--mute)}
+</style>
+<nav class="cats" aria-label="Categorias"><div class="wrap" id="cats"></div></nav>
+<main class="main" id="temas"><div class="wrap"><p class="status" id="status"></p><div id="list"></div></div></main>
+
+<style>
+.contacts{background:var(--navy);color:#fff}
+.contacts .wrap{padding-top:44px;padding-bottom:44px}
+.contacts h2{font-size:clamp(26px,4vw,34px);font-weight:900;margin-bottom:6px}
+.contacts p.sub{opacity:.8;margin:0 0 22px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.cbox{background:#ffffff0f;border:1px solid #ffffff22;border-radius:16px;padding:18px}
+.cbox small{display:block;opacity:.75;font-weight:700;font-size:13px}
+.cbox strong{display:block;font:800 19px Montserrat,sans-serif;margin:4px 0 2px;white-space:nowrap}
+.cbox a{color:var(--gold);font-weight:700;font-size:14px}
+footer{background:#071636;color:#c9d4ee;font-size:14px}
+footer .wrap{padding-top:22px;padding-bottom:22px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+</style>
+<section class="contacts" id="contatos">
+  <div class="wrap">
+    <h2>Fale com o colégio</h2>
+    <p class="sub">Recepção e secretaria: segunda a quinta, 7h30–12h e 13h–17h30; sexta até 17h.</p>
+    <div class="cgrid">
+      <div class="cbox"><small>Atendimento geral (todos os setores)</small><strong>(44) 3236-8001</strong><a href="tel:+554432368001">Ligar</a></div>
+      <div class="cbox"><small>SOE Anos Finais e Médio · Prof. Vinícius</small><strong>(44) 9883-0270</strong><a href="https://wa.me/554498830270">Abrir WhatsApp</a></div>
+      <div class="cbox"><small>SOE Infantil e Anos Iniciais · Prof.ª Juliana</small><strong>(44) 9700-5742</strong><a href="https://wa.me/554497005742">Abrir WhatsApp</a></div>
+      <div class="cbox"><small>Instagram oficial</small><strong>@colegio.fap</strong><a href="https://instagram.com/colegio.fap">Abrir perfil</a></div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>Colégio Adventista do Paraná · Colégio FAP · Formar pessoas, transformar o mundo</span><span>Manual da Família <span class="ano">2026</span></span></div></footer>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:50;display:none}
+.sheet.on{display:block}
+.scrim{position:absolute;inset:0;background:#040b1fb3;backdrop-filter:blur(3px)}
+.panel{position:absolute;right:0;top:0;bottom:0;width:min(760px,100%);background:var(--card);color:var(--ink);overflow-y:auto;box-shadow:-20px 0 50px #0006;animation:slide .25s ease-out}
+@keyframes slide{from{transform:translateX(40px);opacity:0}}
+.phead{position:sticky;top:0;background:var(--navy);color:#fff;padding:18px 20px 22px;z-index:2}
+.pbar{display:flex;gap:8px;align-items:center;margin-bottom:14px}
+.pbar button{border:0;background:#ffffff1a;color:#fff;border-radius:12px;min-height:44px;padding:0 14px;font-weight:700;font-size:14px}
+.pbar .x{margin-left:auto;width:44px;padding:0;font-size:18px}
+.phead small{color:var(--gold);font-weight:800;font-size:13px}
+.phead h2{font-size:clamp(26px,4.5vw,36px);font-weight:900;margin-top:4px}
+.pimg{height:clamp(170px,30vw,240px);overflow:hidden;background:var(--soft)}
+.pimg{position:relative}
+.pimg img{position:relative;width:100%;height:100%;object-fit:contain;display:block}
+.pimg img.bg{position:absolute;inset:0;object-fit:cover;filter:blur(20px) brightness(.8);transform:scale(1.25)}
+.pimg .fb svg{max-width:90px}
+.pbody{padding:22px 22px 30px}
+.pbody p{margin:0 0 14px}
+.pbody ul,.pbody ol{margin:0 0 16px;padding-left:24px}.pbody li{margin:0 0 8px}.pbody ol li::marker{font-weight:800;color:light-dark(var(--navy),var(--gold))}
+.pbody h3{font-size:18px;font-weight:800;margin:22px 0 10px}
+.pbody blockquote{margin:0 0 16px;padding:14px 18px;border-left:4px solid var(--gold);background:var(--soft);border-radius:0 12px 12px 0;font-style:italic}
+.note{background:var(--soft);border-radius:14px;padding:14px 16px;margin:0 0 16px;font-size:15px}
+.note b{color:light-dark(var(--navy),var(--gold))}
+.tbl{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font:800 13px Montserrat,sans-serif;color:var(--mute)}
+.tbl td.n{text-align:right;white-space:nowrap;font-weight:700}
+.t{white-space:nowrap;font-weight:700}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px;margin:0 0 16px}
+.people .pp{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.people img,.people i{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--gold);background:var(--soft)}
+.people i{display:grid;place-items:center;font:800 18px Montserrat,sans-serif;font-style:normal;color:light-dark(var(--navy),var(--gold))}
+.people b{display:block;font-family:Montserrat,sans-serif;font-size:15px;line-height:1.25}
+.people small{display:block;color:var(--mute);font-size:13px;line-height:1.35;margin-top:2px}
+.pnav{display:flex;gap:10px;border-top:1px solid var(--line);padding:16px 22px 28px}
+.pnav button{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:12px;min-height:56px;text-align:left;font-size:14px}
+.pnav button b{display:block;font-family:Montserrat,sans-serif}
+.pnav button:last-child{text-align:right}
+.pnav button:disabled{visibility:hidden}
+.subbox{background:var(--navy);color:#fff;border-radius:16px;padding:16px 18px;margin:0 0 18px}
+.subbox p{margin:4px 0 12px;opacity:.85;font-size:14px}
+.subbtn{display:flex;flex-wrap:wrap;gap:8px}
+.subbtn a{background:var(--gold);color:var(--navy);text-decoration:none;font-weight:800;font-size:14px;border-radius:12px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}
+.subbtn a:last-child{background:#ffffff1f;color:#fff}
+.cal td{padding-top:12px;padding-bottom:12px}
+.ev{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 10px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.ev:last-child{border-bottom:0}
+.add{display:flex;gap:6px;flex:none}
+.add a{font-size:12px;font-weight:800;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:5px 8px;color:light-dark(var(--navy),var(--gold))}
+.add a:hover{border-color:var(--gold)}
+.pend{display:inline-block;background:#f3c23133;color:light-dark(#7a5a00,var(--gold));font-weight:800;font-size:12px;padding:2px 8px;border-radius:6px;margin-left:6px;vertical-align:middle}
+@media(max-width:600px){.tbl{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-size:12px;font-weight:700}.stack td:empty{display:none}}
+</style>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="ptitle">
+  <div class="scrim" id="scrim"></div>
+  <article class="panel" id="panel">
+    <div class="phead">
+      <div class="pbar"><button id="back">← Voltar</button><button id="copy">Copiar link</button><button class="x" id="close" aria-label="Fechar">✕</button></div>
+      <small id="pcat"></small><h2 id="ptitle"></h2>
+    </div>
+    <div class="pimg" id="pimg"></div>
+    <div class="pbody" id="pbody"></div>
+    <div class="pnav"><button id="prev"></button><button id="next"></button></div>
+  </article>
+</div>
+
+<style>
+.leia-fab{position:fixed;right:max(10px,env(safe-area-inset-right));bottom:0;z-index:40;display:flex;align-items:flex-end;gap:4px;border:0;background:none;padding:0}
+.leia-fab .bub{position:relative;margin-bottom:96px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px 16px 4px 16px;padding:10px 14px;font-weight:800;font-size:14px;box-shadow:0 8px 24px #0c235726;white-space:nowrap}
+.leia-fab img{width:auto;height:150px;display:block;filter:drop-shadow(0 8px 14px #0c235740);transform-origin:50% 100%;animation:bob 3.2s ease-in-out infinite}
+.leia-fab:hover img{animation:wave .6s ease-in-out 2}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@keyframes wave{25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}
+@media(max-width:600px){.leia-fab img{height:112px}.leia-fab .bub{margin-bottom:70px;font-size:13px;padding:8px 11px}}
+.chat{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:45;width:min(380px,calc(100vw - 32px));height:min(580px,calc(100dvh - 32px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:22px;box-shadow:0 24px 60px #0c235755;display:none;flex-direction:column;overflow:hidden}
+.chat.on{display:flex}
+.chead{display:flex;align-items:center;gap:12px;padding:12px 14px;background:linear-gradient(135deg,#f8d9d6,#fbe9b6);color:#0d1b3d}
+.chead img{width:46px;height:46px;border-radius:50%;border:2px solid #fff}
+.chead b{display:block;font:800 16px Montserrat,sans-serif}.chead small{font-size:13px;opacity:.75}
+.chead button{margin-left:auto;width:40px;height:40px;border:0;border-radius:12px;background:#ffffff99;color:#0d1b3d;font-size:16px}
+.msgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.m{max-width:86%;padding:10px 13px;border-radius:16px;font-size:15px;line-height:1.45}
+.m.l{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px}
+.hello{display:flex;gap:8px;align-items:flex-end}.hello img{height:110px;width:auto;flex:none;animation:pop .25s ease-out}.hello.old img{display:none}
+@keyframes pop{from{transform:scale(.9);opacity:0}}
+.dots::after{content:'…';animation:dots 1s steps(3) infinite}
+.m.u{align-self:flex-end;background:var(--navy);color:#fff;border-bottom-right-radius:4px}
+.m button.lk{display:block;margin-top:8px;border:0;background:var(--soft);color:light-dark(var(--navy),var(--gold));border-radius:10px;padding:8px 10px;font-weight:800;font-size:14px;text-align:left;width:100%}
+.m a{color:light-dark(var(--navy),var(--gold));font-weight:800}
+.sug{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px;background:var(--bg)}
+.sug button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 12px;font-size:13px;font-weight:700}
+.cform{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+.cform input{flex:1;height:46px;border:1px solid var(--line);border-radius:14px;padding:0 14px;font:16px "Nunito Sans",sans-serif;background:var(--bg);color:var(--ink)}
+.cform button{width:46px;height:46px;border:0;border-radius:14px;background:var(--navy);color:#fff;font-size:18px}
+.cnote{font-size:12px;color:var(--mute);text-align:center;padding:0 10px 8px}
+</style>
+<button class="leia-fab" id="leiaBtn" aria-label="Fale com a Leia"><span class="bub">Fale com a Leia</span><img src="leia-mascote.webp" alt=""></button>
+<section class="chat" id="chat" aria-label="Conversa com a Leia">
+  <div class="chead"><img src="leia-avatar.jpg" alt=""><div><b>Leia</b><small>Tiro dúvidas sobre o Manual da Família</small></div><button id="chatX" aria-label="Fechar conversa">✕</button></div>
+  <div class="msgs" id="msgs"></div>
+  <div class="sug" id="sug"></div>
+  <form class="cform" id="cform"><input id="cin" autocomplete="off" placeholder="Pergunte para a Leia…" aria-label="Sua pergunta"><button aria-label="Enviar">➤</button></form>
+  <div class="cnote">A Leia responde com base no Manual da Família. Em caso de dúvida, fale com a secretaria.</div>
+</section>
+
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script>
+{
+/* ===== Para atualizar o manual, edite só este bloco ===== */
+const ANO = '2027';
+const IC = {
+  heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>',
+  users:'<circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.4.2 4.3 1.8 4.8 4.8"/>',
+  phone:'<path d="M6 3h3l1.5 4-2 1.3a11 11 0 0 0 5.2 5.2L15 11.5l4 1.5v3a2 2 0 0 1-2 2A14 14 0 0 1 4 5a2 2 0 0 1 2-2Z"/>',
+  doc:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>',
+  clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+  shield:'<path d="M12 3 5 6v5c0 4.5 3 8.2 7 10 4-1.8 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/>',
+  bus:'<rect x="5" y="4" width="14" height="13" rx="2.5"/><path d="M5 11h14M8 20v-3M16 20v-3"/><circle cx="8.5" cy="14" r=".8"/><circle cx="15.5" cy="14" r=".8"/>',
+  car:'<path d="M4 16v-4l2-5h12l2 5v4z"/><circle cx="8" cy="16.5" r="1.6"/><circle cx="16" cy="16.5" r="1.6"/><path d="M4 12h16"/>',
+  bag:'<path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/>',
+  gift:'<rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M12 9v11M4 13h16M12 9c-2-4-6-3-5 0M12 9c2-4 6-3 5 0"/>',
+  food:'<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M16 3c-2 1-3 4-3 7h3v11"/>',
+  book:'<path d="M5 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H5zM19 4h-6"/><path d="M13 6a2 2 0 0 1 2-2h4v14h-4a2 2 0 0 0-2 2"/>',
+  tablet:'<rect x="6" y="3" width="12" height="18" rx="2"/><path d="M11 18h2"/>',
+  chat:'<path d="M4 5h16v11H9l-5 4z"/>',
+  scale:'<path d="M12 4v16M6 20h12M5 8h14M5 8l-2.5 6a3 3 0 0 0 5 0zM19 8l-2.5 6a3 3 0 0 0 5 0z"/>',
+  shirt:'<path d="m8 4-5 3 2 4 2-1v10h10V10l2 1 2-4-5-3a4 4 0 0 1-8 0Z"/>',
+  pencil:'<path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/>',
+  route:'<circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/>',
+  cal:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',
+  chart:'<path d="M4 20h16M7 16v-5M12 16V7M17 16v-8"/>',
+  redo:'<path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/>',
+  check:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 5-6"/>',
+  code:'<path d="m9 8-4 4 4 4M15 8l4 4-4 4"/>',
+  globe:'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c3 3 3 14 0 17M12 3.5c-3 3-3 14 0 17"/>',
+  cap:'<path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',
+  target:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>',
+  key:'<circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l2 2"/>',
+  map:'<path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11Z"/><circle cx="12" cy="10" r="2.2"/>',
+  plane:'<path d="M3 13l18-8-6 16-3-7z"/>',
+  music:'<path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>',
+  home:'<path d="m4 11 8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/>',
+  sitemap:'<rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>'
+};
+const CATS = [
+  {id:'boas-vindas',t:'Boas-vindas'},
+  {id:'equipe',t:'Nossa equipe'},
+  {id:'comunicacao',t:'Comunicação e secretaria'},
+  {id:'rotina',t:'Rotina escolar'},
+  {id:'etica',t:'Código de Ética'},
+  {id:'aprendizagem',t:'Estudo e avaliação'},
+  {id:'programas',t:'Programas e cursos'}
+];
+const P = (n,r,a)=>`<div class="pp">${a?`<img src="img/av-${a}.webp" alt="" loading="lazy">`:`<i>${n.replace(/^Pastor(a)? /,'').split(' ').map(w=>w[0]).slice(0,2).join('')}</i>`}<span class="pt"><b>${n}</b><small>${r}</small></span></div>`;
+const S = [
+ {id:'missao',c:'boas-vindas',ic:'target',t:'Missão, visão e lema',k:'missão visão lema identidade propósito',b:`
+<h3>Missão</h3><p>Somos um Centro Educacional Adventista com ambiente acolhedor e inovador para formação de missionários.</p>
+<h3>Visão</h3><p>Ser o Centro Educacional Adventista no Centro-Sul do Brasil, reconhecido por sua identidade, sustentabilidade, tecnologia e internacionalização até 2030.</p>
+<h3>Lema</h3><blockquote>Formar pessoas para transformar o mundo!</blockquote>`},
+ {id:'pilares',c:'boas-vindas',ic:'sitemap',t:'Nossos pilares',k:'pilares identidade sustentabilidade tecnologia internacionalização planejamento estratégico',b:`
+<p>Quatro pilares sustentam tudo o que fazemos, da faculdade à Educação Infantil:</p>
+<h3>Identidade · Fortalecendo nossas raízes</h3><p>Nossa identidade é cristã, firmada nos valores da Bíblia: amor a Deus, respeito ao próximo e alegria em servir. Capelas, Ensino Religioso e ações de voluntariado fazem parte da rotina e ajudam a formar estudantes com coração missionário, prontos para servir e fazer a diferença onde estiverem.</p>
+<h3>Sustentabilidade · Cuidando do nosso lar</h3><p>Ensinamos o cuidado com a criação na prática. O campus da FAP investe em energia limpa e em uma gestão responsável, para durar e servir por muitas gerações.</p>
+<h3>Tecnologia · Inovando para o futuro</h3><p>Tecnologia a serviço do aprendizado: plataforma E-Class, Biblioteca Digital Árvore, curso Técnico em Informática e este próprio manual interativo, com a Leia.</p>
+<h3>Internacionalização · Conectando horizontes</h3><p>Preparamos nossos alunos para servir em qualquer lugar do mundo, com o Contraturno Bilíngue, o High School com dupla certificação e o Intercâmbio.</p>`},
+ {id:'editorial',c:'boas-vindas',ic:'heart',t:'Palavra do diretor',k:'editorial carta boas vindas missão filosofia',b:`
+<p>Querida família,</p>
+<p>O Colégio Adventista do Paraná compreende a educação como um processo redentivo e integral, fundamentado na Palavra de Deus. Educar, para nós, é restaurar no ser humano a imagem do Criador em todas as dimensões, física, intelectual, social e espiritual, e preparar cada estudante para servir neste mundo e para a eternidade.</p>
+<p>Por isso, a cada ano, entregamos às famílias o Manual da Família, com a organização da vida escolar, nossas diretrizes pedagógicas e nossos princípios disciplinares. Em 2027, ele ganha uma nova forma: agora é um site interativo, que você acessa pelo celular, a qualquer hora, pesquisa o que precisa em segundos e ainda conta com a Leia, nossa assistente virtual, pronta para tirar suas dúvidas sobre o manual.</p>
+<p>A Educação Adventista sempre caminhou com a inovação, mas nunca como fim em si mesma. Toda tecnologia que adotamos está a serviço do nosso propósito maior: formar pessoas que conheçam a Deus, sirvam ao próximo e vivam como missionárias onde quer que estejam.</p>
+<p>Sabemos que essa missão é compartilhada. A família é a primeira escola dos filhos, e é ao lado dela que queremos caminhar. Contem conosco neste novo ano de aprendizado, crescimento e fé.</p>
+<p>Com estima e confiança,<br><b>Tiago Cordeiro da Silva</b><br>Diretor do Colégio FAP</p>`},
+ {id:'educacao-adventista',c:'boas-vindas',ic:'cap',t:'Educação Adventista',k:'filosofia ellen white livro educação formação integral caráter pensadores servir',b:`
+<p>A Educação Adventista entende que educar vai muito além de cumprir um currículo.</p>
+<blockquote>“Significa mais do que a preparação para a vida presente. Visa o ser como um todo, e todo o período da existência possível do homem. É o desenvolvimento harmônico das faculdades físicas, mentais e espirituais. Prepara o estudante para o gozo do serviço neste mundo e para aquela alegria mais elevada por um mais dilatado serviço no mundo vindouro.” (White, <i>Educação</i>, p. 13)</blockquote>
+<p>Esse ideal se apoia em alguns princípios:</p>
+<ul>
+<li><b>Restaurar a imagem de Deus.</b> O grande objetivo da educação é ajudar cada pessoa a desenvolver o melhor que Deus colocou nela.</li>
+<li><b>Formar pensadores.</b> Mais do que repetir o que outros pensaram, o estudante aprende a pensar por si, com senso crítico e princípios firmes.</li>
+<li><b>Desenvolver o ser inteiro.</b> Corpo, mente e espírito crescem juntos: saúde, conhecimento e fé fazem parte da mesma formação.</li>
+<li><b>Construir o caráter.</b> Honestidade, disciplina e responsabilidade valem tanto quanto as notas.</li>
+<li><b>Aprender para servir.</b> A educação verdadeira desperta a alegria de servir a Deus e ao próximo, aqui e na eternidade.</li>
+</ul>`},
+ {id:'siglas',c:'boas-vindas',ic:'doc',t:'Siglas usadas no manual',k:'nomenclaturas legendas siglas significado ei efai efaf em soe sop iasd fap paaeb gia esarte ldb cpb salt ti',b:`
+<p>Siglas que aparecem neste manual, em ordem alfabética:</p>
+<table class="tbl"><tbody>
+<tr><td class="t">CPB</td><td>Casa Publicadora Brasileira, editora da Igreja Adventista e responsável pelo material didático e pela plataforma E-Class</td></tr>
+<tr><td class="t">EFAF</td><td>Ensino Fundamental Anos Finais (6º ao 9º ano)</td></tr>
+<tr><td class="t">EFAI</td><td>Ensino Fundamental Anos Iniciais (1º ao 5º ano)</td></tr>
+<tr><td class="t">EI</td><td>Educação Infantil</td></tr>
+<tr><td class="t">EM</td><td>Ensino Médio</td></tr>
+<tr><td class="t">ESARTE</td><td>Escola Adventista de Artes, que oferece cursos de música e canto no contraturno</td></tr>
+<tr><td class="t">FAP</td><td>Faculdade Adventista do Paraná</td></tr>
+<tr><td class="t">GIA</td><td>Griggs International Academy, escola adventista americana ligada à Andrews University, parceira do programa High School e responsável pelo diploma americano</td></tr>
+<tr><td class="t">IASD</td><td>Igreja Adventista do Sétimo Dia</td></tr>
+<tr><td class="t">LDB</td><td>Lei de Diretrizes e Bases da Educação Nacional</td></tr>
+<tr><td class="t">PAAEB</td><td>Programa Adventista de Avaliação da Educação Básica, avaliação anual da rede</td></tr>
+<tr><td class="t">PBL</td><td>Problem Based Learning (Aprendizagem Baseada em Problemas), metodologia usada na avaliação formativa</td></tr>
+<tr><td class="t">SALT</td><td>Seminário Adventista Latino-Americano de Teologia</td></tr>
+<tr><td class="t">SOE</td><td>Serviço de Orientação Educacional: acompanha o desenvolvimento, o comportamento e o bem-estar do estudante</td></tr>
+<tr><td class="t">SOP</td><td>Serviço de Orientação Pedagógica: acompanha a aprendizagem, os professores e a avaliação</td></tr>
+<tr><td class="t">TI</td><td>Técnico em Informática integrado ao Ensino Médio (1º, 2º e 3º TI)</td></tr>
+</tbody></table>`},
+ {id:'administrativo-fap',c:'equipe',ic:'users',t:'Administração da FAP',k:'diretor geral financeiro bem-estar pastor igreja',b:`
+<div class="people">${P('Pastor Jolivê Chaves','Diretor Geral','jolive')}${P('Everson Braga','Diretor Financeiro')}${P('Pastor Alan Ferraz','Diretor de Bem-Estar Estudantil','alan')}${P('Pastor Julio Diniz','Pastor da IASD FAP','julio')}</div>`},
+ {id:'administrativo-colegio',c:'equipe',ic:'users',t:'Equipe do Colégio FAP',k:'diretor escolar tesoureiro pastor escolar secretaria sop soe coordenação disciplinar orientação',b:`
+<div class="people">${P('Tiago Cordeiro da Silva','Diretor Escolar','tiago')}${P('Eduardo Mello','Tesoureiro','eduardo')}${P('Pastor Tális Keller','Pastor Escolar','talis')}${P('Amanda Lucas','Secretaria','amanda')}${P('Laís Parra','SOP · Ed. Infantil e Anos Iniciais','lais')}${P('Daniela Moraes','SOP · Anos Finais e Ensino Médio','daniela')}${P('Juliana Muller','SOE · Ed. Infantil e Anos Iniciais','juliana')}${P('Vinicius Kümpel','SOE · Anos Finais e Ensino Médio','kumpel')}${P('Pablo Diego da Silva','Coordenação Disciplinar','pablo')}</div>`},
+ {id:'estrutura',c:'equipe',ic:'sitemap',t:'O que faz cada setor',k:'estrutura administrativa direção secretaria tesouraria coordenação pedagógica orientação educacional pastoral',b:`
+<h3>Direção</h3><p>Responde pela administração da escola, seu planejamento, coordenação, execução e avaliação das atividades administrativas e pedagógicas.</p>
+<h3>Secretaria</h3><p>É responsável por toda a escrituração e pelos arquivos referentes à vida escolar do aluno e da escola. A cada bimestre divulga os resultados e o aproveitamento pelo Boletim Escolar.</p>
+<h3>Tesouraria</h3><p>É responsável pelo planejamento, coordenação, execução e controle das atividades financeiras da unidade escolar.</p>
+<h3>Orientação Pedagógica (SOP)</h3><p>Orienta o trabalho pedagógico do corpo docente; coordena e participa da elaboração do planejamento pedagógico; analisa os instrumentos de avaliação e organiza todo o processo educacional.</p>
+<h3>Orientação Educacional (SOE)</h3><p>Proporciona e estimula o estreitamento do vínculo entre o aluno e todos os envolvidos no processo educacional (família, professores, funcionários e equipe técnico-pedagógica). Tem como objetivo tornar sempre mais eficiente o processo de ensino-aprendizagem.</p>
+<h3>Coordenação Disciplinar</h3><p>Zela pela convivência, pela segurança e pelo cumprimento do Código de Ética. Acompanha entradas, saídas, pontualidade e uso do uniforme, registra ocorrências e, quando necessário, convoca a família. Atua junto com o SOE, com um olhar educativo: corrigir, orientar e ajudar o estudante a crescer.</p>
+<h3>Orientação de Inclusão</h3><p>Acompanha os estudantes que precisam de um apoio diferenciado para aprender, como aqueles com necessidades educacionais específicas ou transtornos do desenvolvimento. Orienta professores sobre adaptações nas aulas e nas avaliações, organiza o planejamento individual de cada estudante e mantém diálogo próximo com a família e com os profissionais que o acompanham fora da escola, para que cada um aprenda e participe com autonomia.</p>
+<h3>Serviço Pastoral</h3><p>Zela pelos princípios estabelecidos pela Bíblia e promove a fé, incentivando os alunos a manterem um relacionamento pessoal com Deus, sendo um auxílio na escola, na família e às demais pessoas da comunidade. Atende o aspecto espiritual da vida do aluno e da família e, frequentemente, realiza aulas de Cultura Geral e/ou espiritual, com palestras ou apresentações para grupos de alunos.</p>`},
+ {id:'canais',c:'comunicacao',ic:'chat',t:'Canais de comunicação',k:'telefone whatsapp app agenda instagram contato email atualizar cadastro',b:`
+<p>O atendimento escolar é feito pelo telefone comercial <span class="t">(44) 3236-8001</span>. Por ele você chega a qualquer setor da Educação Básica.</p>
+<div class="note"><b>Importante:</b> é responsabilidade da família manter telefones e e-mail sempre atualizados na secretaria, para que a comunicação não seja interrompida.</div>
+<p>A secretaria mantém a família informada sobre eventos, comunicados, calendário e calendário de avaliações pelo grupo de WhatsApp da turma.</p>
+<h3>Outros canais</h3><ul><li>Agenda escolar</li><li>Instagram: <a href="https://instagram.com/colegio.fap">@colegio.fap</a></li></ul>`},
+ {id:'documentacao',c:'comunicacao',ic:'doc',t:'Documentos escolares',k:'histórico segunda via carteirinha comprovante matrícula portal do aluno declaração',b:`
+<ul>
+<li><b>Histórico escolar:</b> a 1ª via é gratuita. Se precisar de envio pelo correio, é cobrado o valor da postagem. A 2ª via tem valor definido pela secretaria.</li>
+<li><b>Carteirinha do estudante:</b> digital, pelo Portal do Aluno.</li>
+<li><b>Comprovante de matrícula:</b> digital, pelo Portal do Aluno.</li>
+<li><b>Boletim escolar:</b> digital, pelo Portal do Aluno, atualizado a cada bimestre.</li>
+</ul>`},
+ {id:'horario-secretaria',c:'comunicacao',ic:'clock',t:'Horário da recepção e secretaria',k:'atendimento horário funcionamento secretaria recepção',b:`
+<table class="tbl"><tbody>
+<tr><td>Segunda a quinta</td><td class="n">7h30–12h · 13h–17h30</td></tr>
+<tr><td>Sexta-feira</td><td class="n">7h30–12h · 13h–17h</td></tr>
+</tbody></table>
+<div class="note">Para conversar com professores, procure diretamente o SOE ou o SOP.</div>`},
+ {id:'atendimento',c:'comunicacao',ic:'phone',t:'Atendimento SOE e SOP',k:'agendar conversa professor orientação whatsapp vinícius juliana atendimento docente',b:`
+<p>A equipe pedagógica atende com agendamento pelo WhatsApp:</p>
+<table class="tbl"><tbody>
+<tr><td>Prof. Vinícius<br><small>Anos Finais e Ensino Médio</small></td><td class="n"><a href="https://wa.me/554498830270">(44) 9883-0270</a></td></tr>
+<tr><td>Prof.ª Juliana<br><small>Ed. Infantil e Anos Iniciais</small></td><td class="n"><a href="https://wa.me/554497005742">(44) 9700-5742</a></td></tr>
+</tbody></table>
+<h3>Atendimento com professores</h3>
+<p>Os professores atendem os pais sempre acompanhados pelo SOE ou SOP, com agendamento prévio. Não é permitido que professores atendam pais nos corredores, na porta da sala ou em frente à escola.</p>`},
+ {id:'reuniao-pais',c:'comunicacao',ic:'users',t:'Reunião de pais',k:'conselho participativo bimestral atestado trabalho convocação',b:`
+<p>A reunião de pais é bimestral, no conselho participativo, e é informada pelos canais de comunicação.</p>
+<p>O colégio oferece atestado para apresentar no trabalho quando a reunião coincide com o horário de serviço, para que todas as famílias possam participar.</p>
+<p>Além disso, os responsáveis podem ser convocados pelo SOE ou pela Coordenação Disciplinar para um acompanhamento mais próximo da vida escolar do estudante.</p>`},
+ {id:'horario-aulas',c:'rotina',ic:'clock',t:'Horário das aulas',k:'entrada saída manhã tarde turno contraturno itinerários técnico ensino médio sexta',b:`
+<table class="tbl stack"><thead><tr><th>Curso</th><th>Manhã</th><th>Tarde</th></tr></thead><tbody>
+<tr><td>Educação Infantil</td><td>Seg a sex <span class="t">7h30–11h55</span></td><td>Seg a qui <span class="t">13h10–17h40</span><br>Sex <span class="t">13h10–17h10</span></td></tr>
+<tr><td>Anos Iniciais e contraturno</td><td>Seg a sex <span class="t">7h30–11h55</span></td><td>Seg a qui <span class="t">13h10–17h40</span><br>Sex <span class="t">13h10–17h10</span></td></tr>
+<tr><td>Anos Finais</td><td>Seg a sex <span class="t">7h30–11h55</span></td><td>Seg a qui <span class="t">13h10–17h40</span><br>Sex <span class="t">13h10–17h10</span></td></tr>
+<tr><td>Ensino Médio</td><td>Seg a qui <span class="t">7h30–11h55</span><br>Sex <span class="t">7h30–12h40</span></td><td>Seg: Itinerários <span class="t">13h10–17h40</span><br>Ter ou qui*: Ed. Física e Inglês <span class="t">13h10–17h40</span></td></tr>
+<tr><td>Técnico em Informática</td><td>Seg a qui <span class="t">7h30–11h55</span><br>Sex 1º TI <span class="t">7h30–11h55</span><br>Sex 2º e 3º TI <span class="t">7h30–12h40</span></td><td>Seg, ter e qua: Itinerários <span class="t">13h10–17h40</span></td></tr>
+</tbody></table>
+<div class="note">*Nesse período, o estudante se matricula na modalidade esportiva de sua escolha e na turma de inglês conforme sua proficiência. A matrícula é feita pelo SOP, com os alunos, na primeira semana de aulas, assim como a matrícula nos Itinerários do Ensino Médio.</div>`},
+ {id:'atrasos',c:'rotina',ic:'clock',t:'Atrasos',k:'tolerância 5 minutos catraca reconhecimento facial falta primeira aula chegada',b:`
+<p>A entrada é feita por catracas com leitura facial.</p>
+<ul>
+<li>Tolerância de até <b>5 minutos</b> (<span class="t">7h35</span> ou <span class="t">13h15</span>), sem perda da primeira aula.</li>
+<li>Depois disso, o estudante aguarda em espaço combinado e entra na 2ª aula, ficando com falta na 1ª.</li>
+<li><b>Ed. Infantil e 1º ao 5º ano:</b> quando chegam atrasados, recebem apontamento e entram em aula imediatamente.</li>
+</ul>
+<p>A entrada após a tolerância pode ser admitida em situações especiais.</p>`},
+ {id:'saidas',c:'rotina',ic:'route',t:'Saídas e saída antecipada',k:'buscar mais cedo liberação google forms agenda autorização internos preceptoria',b:`
+<p>A escola segue estritamente os critérios de liberação escolhidos pela família no Google Forms enviado aos pais. Do 6º ano ao Ensino Médio, o estudante pode sair sem acompanhante, desde que autorizado pelo responsável.</p>
+<p>Na saída antecipada, o estudante só é dispensado pela Coordenação Disciplinar ou pelo SOE/SOP, quando o responsável comunica pela agenda o motivo e o horário da saída.</p>
+<p>A saída antecipada de alunos internos deve ser solicitada pela preceptoria.</p>`},
+ {id:'seguranca',c:'rotina',ic:'shield',t:'Segurança',k:'portão monitor placa cadastro carro leitor portaria visitantes pátio permanência monitoria 30 minutos',b:`
+<ul>
+<li>Os estudantes são recebidos pelo monitor no portão e encaminhados ao pátio ou à sala.</li>
+<li>Visitantes e pais não acessam o pátio sem permissão prévia da portaria.</li>
+<li>O responsável que precisa entrar de carro no colégio deve <b>cadastrar a placa do veículo na portaria</b>, para que ela seja reconhecida pelo leitor da entrada.</li>
+<li>A permanência no colégio é restrita aos horários de aulas e atividades. Há monitoria <b>até 30 minutos antes</b> do início e <b>30 minutos depois</b> do fim das aulas. Fora disso, não é permitido permanecer.</li>
+</ul>`},
+ {id:'estacionamento',c:'rotina',ic:'car',t:'Estacionamento e embarque',k:'ônibus corredor fila dupla embarque desembarque carro trânsito',b:`
+<ul>
+<li>Os ônibus têm exclusividade para estacionar na frente do colégio.</li>
+<li>Há um corredor sinalizado para embarque e desembarque. Nele não é permitido estacionar nem descer do carro: é uma via de fluxo direto.</li>
+<li>Não é permitido fazer fila dupla nem circular fora do corredor.</li>
+<li>Os seguranças do pátio externo da FAP podem abordar quem estiver parado no espaço dos ônibus. É pela segurança dos nossos estudantes.</li>
+</ul>`},
+ {id:'transporte',c:'rotina',ic:'bus',t:'Transporte escolar',k:'van transportador terceirizado',b:`
+<p>O transporte é oferecido por transportadores independentes, e a escola não tem vínculo com nenhuma empresa.</p>
+<div class="note">Ao contratar, acompanhe a segurança, a documentação e a pontualidade do serviço.</div>`},
+ {id:'material',c:'rotina',ic:'bag',t:'Material escolar',k:'livros apostilas loja identificação nome uniforme etiqueta',b:`
+<ul>
+<li>Todo material deve ter nome completo e série, para facilitar a devolução em caso de perda.</li>
+<li>Todas as peças do uniforme devem ser identificadas com caneta permanente para tecido.</li>
+<li>A <b>lista de materiais</b> está disponível na loja da FAP ou na secretaria escolar.</li>
+<li>Livros e apostilas são adquiridos na loja da FAP.</li>
+<li>O estudante deve ir às aulas com os livros ou apostilas.</li>
+</ul>`},
+ {id:'objetos',c:'rotina',ic:'tablet',t:'Objetos extraclasse',k:'celular eletrônicos fone perda achados e perdidos dinheiro valor lei federal',b:`
+<p>A escola não se responsabiliza por objetos que não fazem parte do material escolar, como brinquedos, eletrônicos, bichinhos, celulares e fones.</p>
+<p>Materiais escolares perdidos ficam no <b>achados e perdidos</b> até serem devolvidos aos donos.</p>
+<p>Evite que o estudante leve dinheiro além do uso diário ou objetos de valor.</p>
+<div class="note"><b>Celulares e eletrônicos:</b> o uso pelos estudantes é proibido na escola, inclusive no recreio e nos intervalos, conforme a Lei Federal nº 15.100/2025. Veja mais em Celulares e eletrônicos.</div>`},
+ {id:'brinquedos',c:'rotina',ic:'gift',t:'Dia do brinquedo',k:'educação infantil dia do brinquedo proibido armas pilha barato simples',b:`
+<p>Na Educação Infantil, o dia do brinquedo é avisado pela agenda. É um momento de brincar junto, compartilhar e aprender a cuidar das coisas.</p>
+<h3>O que enviar</h3>
+<p>Prefira um brinquedo simples e de baixo custo. Assim, se ele quebrar, se perder ou for trocado entre os colegas, a perda não pesa para a criança nem para a família.</p>
+<h3>O que não enviar</h3>
+<ul>
+<li>Brinquedos que remetam à violência, como armas, espadas e flechas</li>
+<li>Jogos eletrônicos e brinquedos a pilha</li>
+<li>Peças muito pequenas, que podem ser engolidas</li>
+<li>Patins, skate e bicicleta</li>
+</ul>
+<div class="note">Fora do dia combinado, os brinquedos são recolhidos e devolvidos somente ao responsável.</div>`},
+ {id:'aniversarios',c:'rotina',ic:'gift',t:'Festas de aniversário',k:'aniversário comemoração lanche bolo capela',b:`
+<h3>Ed. Infantil e Anos Iniciais</h3>
+<ul><li>As festas são coletivas, com todos os aniversariantes do período, no fim do mês ou do bimestre, como combinado com a professora.</li><li>Os responsáveis dos aniversariantes se organizam para providenciar o lanche, seguindo as orientações de lanche saudável do colégio (veja Cantina e lanche).</li><li>Por falta de espaço, não é possível a participação da família.</li></ul>
+<h3>Anos Finais e Ensino Médio</h3>
+<ul><li>Os aniversariantes são homenageados pelo colégio no horário das capelas.</li><li>Se a família quiser levar algo, combine antes com a orientação.</li><li>Por falta de espaço, não é possível a participação da família.</li></ul>`},
+ {id:'cantina',c:'rotina',ic:'food',t:'Cantina e lanche',k:'puro sabor vlupt app pix cartão saldo lanche saudável',b:`
+<p>A <b>Cantina Puro Sabor</b> não vende para pagamento posterior.</p>
+<ul>
+<li>Compra presencial: PIX, cartão de crédito, débito e dinheiro.</li>
+<li><b>App VLUPT:</b> baixe no celular do responsável, faça o cadastro, insira saldo e acompanhe todas as compras do seu filho. Não há compra com saldo negativo. Download: <a href="https://m.vlupt.com/app">m.vlupt.com/app</a></li>
+</ul>
+<h3>Lanche de casa</h3>
+<p>O lanche individual é responsabilidade dos pais. Prefira opções saudáveis. Não recomendamos salgadinhos industrializados, frituras, condimentos, refrigerantes e excesso de açúcar, que prejudicam o aprendizado e causam irritabilidade, sonolência e preguiça.</p>`},
+ {id:'biblioteca',c:'rotina',ic:'book',t:'Biblioteca',k:'livros empréstimo sacola leitura multa atraso devolução',b:`
+<p>A biblioteca tem materiais de leitura e apoio acadêmico em formato físico e digital.</p>
+<ul>
+<li>Ed. Infantil e Anos Iniciais têm um horário semanal na biblioteca, para troca de livros e atividades de incentivo à leitura, como contação de histórias e encenações.</li>
+<li>Cada criança recebe uma <b>sacola da leitura</b>, que funciona como carteirinha.</li>
+<li>Em caso de atraso na devolução, a multa é enviada por e-mail ao responsável e por bilhete na sacolinha.</li>
+<li>Com pendência, o estudante não retira novos livros até regularizar.</li>
+</ul>
+<div class="note">Prazos, valores de multa e regras completas estão no <b>Regulamento da Biblioteca</b>, no bloco Código de Ética.</div>`},
+ {id:'biblioteca-digital',c:'rotina',ic:'tablet',t:'Biblioteca Digital Árvore',k:'árvore de livros digital voucher token audiolivro inglês',b:`
+<p>A partir do 4º ano, os alunos contam com a <b>Árvore de Livros</b>, biblioteca digital com mais de 5.000 títulos, jornais e revistas do mundo inteiro e acervo exclusivo em inglês, com audiolivros e gamificação para incentivar a leitura.</p>
+<div class="note"><b>Como acessar:</b> é só aguardar o voucher de acesso, que é enviado pela biblioteca escolar.</div>`},
+ {id:'visitacao',c:'rotina',ic:'home',t:'Visitação às famílias',k:'visita professor casa',b:`
+<p>A visitação aproxima professor e estudante e fortalece os laços afetivos, o que contribui para o processo pedagógico.</p>
+<ul><li>As visitas são agendadas previamente com as famílias.</li><li>Quem não se sentir à vontade pode avisar a professora para não ser incluído no programa.</li></ul>`},
+ {id:'uniforme',c:'rotina',ic:'shirt',t:'Uniforme',k:'roupa tênis chinelo crocs calça camiseta agasalho casaco frio inverno',b:`
+<p>O uniforme é obrigatório para todos os alunos desde o primeiro dia de aula, inclusive em atividades externas (passeios, jogos etc.).</p>
+<ul>
+<li>É composto por calça, camiseta e agasalho.</li>
+<li>O calçado deve ser tênis. Não é permitido chinelo, sandália ou crocs.</li>
+<li>Não é permitido descaracterizar ou customizar o uniforme.</li>
+<li>Coloque nome legível no uniforme. O colégio não se responsabiliza em caso de perda.</li>
+<li>Cada ausência do uniforme gera uma ocorrência.</li>
+<li>Ed. Infantil: recomendamos mandar uma troca de roupa para emergências. A escola não tem reserva.</li>
+</ul>
+<h3>Observações</h3>
+<ul>
+<li>Se houver necessidade de chinelo (pés machucados), apresente recomendação médica.</li>
+<li>No inverno, o uso do uniforme deve ser mantido. Há casacos e jaquetas do uniforme para os dias frios.</li>
+</ul>`},
+ {id:'aparelhos',c:'rotina',ic:'tablet',t:'Celulares e eletrônicos',k:'celular smartphone tablet fone proibido sala de aula recreio lei federal 15.100',b:`
+<p>Conforme a <b>Lei Federal nº 15.100, de 13 de janeiro de 2025</b>, é proibido aos estudantes usar celulares e outros aparelhos eletrônicos portáteis pessoais durante as aulas, o recreio e os intervalos.</p>
+<ul>
+<li>O uso só é permitido para fins pedagógicos, com orientação do professor.</li>
+<li>A lei também prevê exceções para acessibilidade, condições de saúde e situações de perigo, necessidade ou força maior.</li>
+</ul>
+<p>O colégio não se responsabiliza por perda ou dano de aparelhos como celulares, tablets, fones e games trazidos pelo estudante.</p>`},
+ {id:'saida-escola',c:'rotina',ic:'route',t:'Saída da escola',k:'buscar antes autorização direção por escrito telefone assinatura',b:`
+<p>O estudante só deixa a escola após o término da última aula, conforme os critérios de liberação informados pela família no Google Forms.</p>
+<p>Para a saída antecipada, o responsável deve avisar pela agenda o motivo e o horário. A liberação é feita somente pela Coordenação Disciplinar ou pelo SOE/SOP.</p>
+<div class="note">O estudante que falsificar a assinatura dos responsáveis estará sujeito às medidas disciplinares.</div>`},
+ {id:'etica-direitos-estudante',c:'etica',ic:'check',t:'Direitos do estudante',k:'direitos aluno revisão de prova avaliação documentos transferência educação física dispensa atestado',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<h3>Constituem direitos do estudante:</h3>
+<ol start="1">
+<li>Ser tratado com respeito, atenção e ética pela administração, professores e colaboradores da Unidade Escolar.</li>
+<li>Ter acesso ao Regimento Escolar, principalmente aos artigos referentes aos Direitos, Deveres, Proibições, Medidas disciplinares ou pedagógicas, à Proposta Pedagógica, ao Código de Ética Escolar e demais regulamentos.</li>
+<li>Receber educação compatível com as diretrizes nacionais e alinhadas à filosofia adventista, refletindo a proposta pedagógica e respeitando a legislação vigente, a fim de contribuir para o seu desenvolvimento como pessoa, bem como seu preparo para o exercício da cidadania e sua qualificação para o trabalho.</li>
+<li>Participar, em igualdade de condições, das atividades escolares, sociais, cívicas e recreativas, destinadas à sua formação e promovidas pela Unidade Escolar.</li>
+<li>Solicitar orientações educacionais acadêmicas aos professores e à equipe pedagógica da Unidade Escolar, sempre que julgar necessário.</li>
+<li>Apresentar sugestões, de forma verbal ou por escrito, de medidas que contribuam para o melhoramento da vida escolar, tanto aos professores quanto à administração.</li>
+<li>Tomar conhecimento, por meio do Boletim Escolar, de sua frequência e aproveitamento.</li>
+<li>Solicitar revisão de avaliações, sempre por escrito, no prazo de dois dias úteis a partir da divulgação dos resultados, devendo apresentar justificativas razoáveis para o pedido, cabendo ao professor analisar os motivos elencados e corrigir novamente a prova, podendo atribuir nota igual ou maior da inicialmente relatada.</li>
+<li>Requerer por si ou por seus responsáveis, quando discente com menos de 18 anos, sempre que necessário, certidões, certificados, diplomas, ou qualquer outro documento comprobatório de sua situação escolar, assumindo, quando for o caso, os custos respectivos.</li>
+<li>Requerer por si ou por seus responsáveis, quando discente com menos de 18 anos, mediante apresentação de atestado de vaga, a declaração de transferência escolar.</li>
+<li>Utilizar as instalações da Unidade Escolar para atividades extraclasse, desde que em horário compatível com as demais atividades educacionais, pedagógicas, segundo o programa da Unidade Escolar e disponibilidade de ambiente no horário pretendido, mediante prévia autorização da administração escolar, sob a orientação ou acompanhamento de um funcionário.</li>
+<li>Solicitar, por meio de seus pais e/ou representante legal, dispensa das atividades de Educação Física, quando necessário ou mediante apresentação de atestado médico.</li>
+<li>Encontrar, na Unidade Escolar, um ambiente organizado, limpo e apropriado para o bom desenvolvimento educacional.</li>
+<li>Receber, do professor, todas as ferramentas pedagógicas, previstas no Plano de Ensino, necessárias para o seu desenvolvimento educacional e adequada realização das avaliações.</li>
+</ol>`},
+ {id:'etica-deveres-estudante',c:'etica',ic:'pencil',t:'Deveres do estudante',k:'deveres aluno patrimônio indenizar material tarefas pontualidade atraso respeito corredor',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<h3>Deveres do estudante</h3>
+<ol start="1">
+<li>Obedecer às disposições do Regimento Escolar e às determinações dos diversos setores da Unidade Escolar, nos seus respectivos âmbitos de competência.</li>
+<li>Participar, com atitude de cooperação, solidariedade e responsabilidade, das atividades programadas e desenvolvidas na Unidade Escolar.</li>
+<li>Cooperar com a boa manutenção e a higiene dos locais, equipamentos, materiais e móveis disponibilizados para seu uso, devendo zelar pela integridade do ambiente escolar, sob pena de responsabilização por eventual depredação do patrimônio da Unidade Escolar.</li>
+<li>Indenizar os danos materiais causados ao patrimônio da Unidade Escolar, dos colaboradores, dos professores ou dos colegas, em nome próprio, quando maior de 18 anos de idade, ou por meio de seu responsável legal, quando menor.</li>
+<li>Providenciar e trazer às aulas todo o material convencionado necessário ao apropriado desenvolvimento das atividades escolares.</li>
+<li>Portar-se com cordialidade e educação no relacionamento com a administração, professores, colaboradores e colegas da Unidade Escolar, usando vocabulário condizente com a cortesia e o respeito que devem existir no ambiente educacional.</li>
+<li>Não induzir, instigar ou auxiliar colegas em atos de insubordinação às normas do Regimento Escolar, bem como deste Código de Ética e às determinações da administração da Unidade Escolar, abstendo-se inclusive de incentivar e/ou colaborar com ausências individuais e/ou coletivas.</li>
+<li>Ocupar-se, durante as aulas, somente com as atividades planejadas e permitidas pelo professor.</li>
+<li>Ouvir, com atenção, respeito e cidadania, a exposição do professor, do colega ou de qualquer outra pessoa que esteja fazendo uso da palavra no ambiente educacional.</li>
+<li>Apresentar suas tarefas escolares com pontualidade e assiduidade.</li>
+<li>Devolver livros e materiais tomados por empréstimo dentro do prazo estabelecido, sob pena de multas.</li>
+<li>Manter-se atualizado com as informações escolares divulgadas pelos meios físicos e digitais disponíveis.</li>
+<li>Frequentar todas as aulas e atividades extraclasse de forma assídua e pontual, sempre trajado com o uniforme escolar, bem como apresentar uma postura de cooperação e participação.</li>
+<li>Aguardar a chegada do professor na sala de aula, sendo proibida a permanência dos estudantes nas áreas de circulação da Unidade Escolar fora dos períodos de intervalo.</li>
+<li>Responsabilizar-se por sua condição de estudante e cidadão em processo de formação acadêmica, não permitindo que terceiros realizem as tarefas e atividades que lhe são pertinentes.</li>
+<li>Zelar pela imagem e reputação da Unidade Escolar perante a comunidade, tanto no ambiente interno quanto externo, físico ou virtual, fazendo uso de seu nome e marca apenas com expressa autorização, por escrito, da administração ou da Educação Adventista.</li>
+<li>Responsabilizar-se pela guarda e cuidado de todos os seus pertences.</li>
+<li>É dever do estudante chegar pontualmente nas aulas. Em caso de atrasos, sua presença somente será aceita após autorização da administração escolar.</li>
+</ol>`},
+ {id:'etica-orientacoes',c:'etica',ic:'shirt',t:'Orientações especiais aos estudantes',k:'orientações especiais cabelo corte comprimento coloração tintura maquiagem esmalte unhas joias bijuteria piercing alargador brinco colar corrente pulseira boné gorro uniforme namoro beijo mãos dadas contato físico cigarro vape cigarro eletrônico bebida drogas celular tablet sites impróprios jogos de azar fotos vídeos redes sociais',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<h3>Tendo em vista os princípios e valores da filosofia educacional adventista, os estudantes devem atender às seguintes orientações especiais:</h3>
+<ol start="1">
+<li>Para ausentar-se da Unidade Escolar é necessário obter a devida autorização por escrito da coordenação disciplinar ou da administração escolar.</li>
+<li>Os alunos devem se abster de portar, fazer uso, acessar, promover, comercializar ou compartilhar, em meio físico ou virtual, qualquer objeto, programação, publicação ou substância, lícitos ou ilícitos, não autorizados (Exemplo: cigarros, cigarros eletrônicos ou similares, bebidas alcoólicas, drogas lícitas e ilícitas, ou quaisquer outras substâncias tóxicas/entorpecentes), e que representem perigo para a saúde, segurança e integridade física, moral ou psíquica, própria ou de outrem, seja nas dependências ou imediações da Unidade Escolar, ou ainda fora dela, quando vestindo uniforme escolar.</li>
+<li>Aplica-se a mesma regra do item 2 ao que contrariar os princípios e valores fundamentais da filosofia educacional adventista. Tais objetos poderão ser recolhidos e entregues aos pais/responsáveis ou às autoridades competentes conforme cada caso.</li>
+<li>Não é permitida a promoção de eventos de qualquer natureza em qualquer local, envolvendo o nome da Unidade Escolar ou da Educação Adventista, sem prévia e expressa autorização por escrito da administração.</li>
+<li>O estudante não deve impedir a entrada de colegas na Unidade Escolar ou sua frequência às aulas, bem como incitá-los à ausência coletiva.</li>
+<li>O uso de computadores, tablets, celulares e outros dispositivos durante as aulas e provas, serão permitidos exclusivamente quando autorizados pelo Professor.</li>
+<li>O estudante somente poderá adentrar em sala de aula, quando em outra turma, com a devida autorização do Professor.</li>
+<li>É vedado o uso de joias, bijuterias, piercings, alargadores, pulseiras, colares, correntes ou quaisquer outros adornos afins.</li>
+<li>O corte de cabelo deve ser discreto, sem símbolos, letras ou desenhos. Para cabelo masculino o comprimento não deve ultrapassar a gola da camiseta do uniforme.</li>
+<li>Não são permitidas, no cabelo, colorações que não sejam naturais.</li>
+<li>O uso de maquiagem, se adotado, deverá ser de tons discretos, assim como uso de esmaltes nas unhas.</li>
+<li>É dever do estudante se apresentar devidamente uniformizado, sendo vedada qualquer estilização e/ou descaracterização do uniforme, inclusive o acréscimo de peças de vestuário e/ou adorno (bonés, gorros, sandálias, brincos, colares, pulseiras, entre outros itens estranhos ao uniforme) sempre com o devido asseio pessoal e decência nos trajes, de acordo com os princípios de modéstia e simplicidade que norteiam a filosofia educacional adventista;</li>
+<li>É vedado manter qualquer tipo de contato físico-afetivo com colegas ou colaboradores da instituição, que exceda cumprimento cordial, não sendo permitido contato íntimo como beijos, circular ou permanecer de mãos dadas, e outros contatos físicos nas dependências ou imediações da Unidade Escolar ou com o uso do uniforme independentemente se o estudante é namorado ou noivo.</li>
+<li>A unidade escolar reconhece e respeita o namoro entre alunos desde que haja conhecimento e consentimento dos pais/responsáveis e concordância com os princípios da filosofia da Educação Adventista a respeito do tema. Em todo caso, os únicos contatos físicos permitidos no colégio, em suas imediações ou mesmo fora da unidade quando uniformizados, entre quaisquer pessoas, são exclusivamente os contatos próprios das atividades pedagógicas ou recreativas oficiais, sempre sob orientação, supervisão e autorização expressa das autoridades escolares competentes.</li>
+<li>É proibido, nas dependências ou imediações da Unidade Escolar ou com o uso do uniforme escolar: acessar websites cujo conteúdo seja impróprio para o ambiente escolar (tais como namoro eletrônico, pornografia, jogos ou similares), praticar jogos de azar, ou outros artigos afins, e proceder à leitura de livros e revistas cujo conteúdo seja impróprio e incompatível com a itens e entrega apenas aos pais ou responsáveis.</li>
+<li>É proibido fazer uso, na Unidade Escolar, de equipamentos eletrônicos ou sonoros incompatíveis às atividades de aula, que prejudiquem o aprendizado ou perturbem o ambiente educacional.</li>
+<li>Alunos e/ou seus pais ou responsáveis legais devem estar cientes que poderão responder administrativa, civil e criminalmente por tirar/realizar ou compartilhar fotos, gravações de áudio e/ou vídeo, emitir comentários desrespeitosos, publicar conteúdo ofensivo na internet, praticar bullying ou cyberbullying, envolver-se em brigas, usar de meios fraudulentos quando da realização das avaliações ou praticar qualquer conduta no ambiente escolar ou meio virtual que viole a imagem, a honra e/ou a integridade moral de estudantes, professores, colaboradores e administradores, ou da instituição.</li>
+</ol>`},
+ {id:'etica-proibido',c:'etica',ic:'shield',t:'O que é proibido aos estudantes',k:'proibido brigas cola fraude festa aniversário venda rifa abaixo-assinado bullying cyberbullying apelidos xingamentos publicação internet pessoas estranhas bicicleta skate patins pichação logomarca armas estilete objetos cortantes',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<h3>Ainda em conformidade com a filosofia da Educação Adventista, é proibido:</h3>
+<ol start="18">
+<li>O envolvimento em brigas, ou praticar outras condutas incompatíveis com o adequado comportamento social nas dependências e imediações da Unidade Escolar ou com o uso do uniforme.</li>
+<li>Usar de meios fraudulentos quando da realização das avaliações ou quaisquer outras atividades educacionais.</li>
+<li>Promover festas comemorativas, aniversários, premiações, ou quaisquer outros eventos especiais nas dependências da Unidade Escolar sem prévia e expressa autorização da administração.</li>
+<li>Comercializar qualquer produto ou serviço no ambiente escolar sem o consentimento expresso da administração.</li>
+<li>Promover jogos, competições, excursões, coletas, rifas ou outras formas de arrecadação, listas, abaixo-assinados, pedidos, manifestações de qualquer natureza ou outras campanhas nas dependências da unidade escolar e suas imediações sem prévia e expressa autorização da administração escolar.</li>
+<li>Praticar atos de bullying ou cyberbullying contra estudantes, professores, colaboradores e administradores, mediante a adoção de apelidos pejorativos, xingamentos, práticas discriminatórias ou quaisquer outras atitudes que exponham as pessoas a situações embaraçosas, vexatórias e de constrangimento, na instituição ou fora dela, ou ainda em ambientes virtuais.</li>
+<li>Distribuir e/ou veicular qualquer tipo de informação ou publicação, dentro ou fora da Unidade Escolar e mesmo por meio da internet, que envolva o nome da escola, da Educação Adventista, de estudantes, professores, colaboradores ou administradores, sem prévia e expressa autorização da administração escolar.</li>
+<li>Fazer-se acompanhar nas dependências da Unidade Escolar de pessoas estranhas ao ambiente, sem a devida identificação e autorização do setor responsável.</li>
+<li>Andar de bicicleta, skate, patins, tênis de rodinha ou quaisquer outros itens similares nas dependências da Unidade Escolar sem expressa autorização.</li>
+<li>Escrever, desenhar, pichar, grafitar ou de qualquer forma grafar sinais nos edifícios, equipamentos, dependências ou móveis da Unidade Escolar, sob pena de indenização do dano material causado ao patrimônio escolar e/ou das medidas disciplinares cabíveis.</li>
+<li>Infringir as normas que estabelecem o funcionamento e uso das salas especiais e/ou salas de atividades específicas oferecidas pela Unidade Escolar.</li>
+<li>O uso de imagens, papéis timbrados e logomarcas da Unidade Escolar, ou similares sem prévia e expressa autorização por escrito da administração, sob pena de responsabilização administrativa, civil e criminal.</li>
+<li>Portar e/ou usar armas de qualquer tipo, explosivos, substâncias tóxicas ou combustíveis, estiletes, giletes, objetos pontiagudos e cortantes, que ameacem a saúde, segurança e integridade física própria ou do outro, dentro ou fora da escola ou ainda com o uso de uniforme escolar, sob pena de adoção das medidas judiciais cabíveis.</li>
+<li>Trazer para o ambiente escolar, ou compartilhar, áudios, fotos, imagens, livros e revistas que firam a moral ou valores da Educação Adventista sob pena de adoção das medidas pedagógicas, disciplinares e judiciais cabíveis.</li>
+<li>Todos os membros da comunidade escolar devem cumprir todas as normas deste Código de Ética e do Regimento Escolar, bem como as demais normas previstas na legislação vigente, inclusive as que forem criadas após a publicação deste conjunto normativo.</li>
+</ol>`},
+ {id:'etica-direitos-pais',c:'etica',ic:'users',t:'Direitos dos pais e responsáveis',k:'direitos pais responsáveis contrato documentos ocorrências informações',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<h3>Constituem direitos dos pais e/ou responsáveis</h3>
+<ol start="1">
+<li>Representar o estudante no ambiente escolar sempre que necessário.</li>
+<li>Ter acesso às informações sobre ocorrências com estudante na Unidade Escolar.</li>
+<li>Inteirar-se do conteúdo do contrato de prestação de serviços educacionais e receber uma cópia, física ou digital, do referido documento.</li>
+<li>Estar ciente da lista dos direitos, deveres, proibições e medidas disciplinares e pedagógicas dos estudantes e receber uma cópia do Código de Ética.</li>
+<li>Ter acesso a esclarecimentos sobre os planos educacionais e demais assuntos pertinentes à atividade escolar.</li>
+<li>Obter documentos relativos à vida acadêmica do estudante, tais como histórico escolar, boletim, parecer descritivo, termo de transferência e atestado de vagas, ressalvados os relatórios e demais documentos internos da Unidade Escolar cuja divulgação seja vedada.</li>
+<li>Ser informado sobre a Proposta Pedagógica da Unidade Escolar e o desempenho alcançado pelo estudante no seu processo de aprendizagem.</li>
+</ol>`},
+ {id:'etica-deveres-pais',c:'etica',ic:'check',t:'Deveres dos pais e responsáveis',k:'deveres pais responsáveis reuniões buscar horário multa terceiros autorização mensalidade anuidade inadimplência médico especialista reforço recuperação',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<h3>Constituem deveres dos pais e/ou responsáveis</h3>
+<ol start="1">
+<li>Acompanhar o desenvolvimento educacional do estudante bem como as atividades solicitadas pelos educadores, atendendo às requisições da Unidade Escolar.</li>
+<li>Comparecer a todas as reuniões solicitadas pela Unidade Escolar para tomar conhecimento do desenvolvimento educacional e/ou ocorrências do estudante, sob pena das medidas legais cabíveis.</li>
+<li>Não permitir que o estudante permaneça nas dependências da Unidade Escolar após os horários pré-estabelecidos, sob pena de aplicação da multa estabelecida no Contrato Educacional.</li>
+<li>Levar e buscar o estudante da Unidade Escolar nos horários estipulados para o funcionamento das aulas, sendo proibido que terceiros o busquem sem prévia e expressa autorização por escrito do responsável legal.</li>
+<li>Comunicar à administração da Unidade Escolar fatos relevantes que impactem a vida escolar do estudante.</li>
+<li>Providenciar atendimento com médicos ou especialistas quando solicitado pela Unidade Escolar, buscando cumprir o prazo estabelecido, com o objetivo de proporcionar ao estudante as melhores condições educacionais.</li>
+<li>Pagar pontualmente a anuidade escolar, bem como outros compromissos financeiros assumidos contratualmente, sendo que, no caso de eventual inadimplência, o setor financeiro deve ser procurado com a maior brevidade possível a fim de viabilizar a negociação do débito, em prazo não superior ao de vigência do contrato em curso, sob pena de cobrança judicial dos valores devidos e recusa da matrícula do estudante para o período letivo seguinte e demais reflexos descritos no contrato educacional.</li>
+<li>Respeitar a filosofia da instituição, portar-se com cidadania e cordialidade, adotar vocabulário condizente ao ambiente escolar, tratar todos os servidores escolares com respeito e cortesia, bem como cumprir as normas previstas no Regimento Escolar, neste Código e demais regulamentos internos.</li>
+<li>Permanecer nas áreas reservadas aos pais e responsáveis, aguardando o encaminhamento aos setores competentes, sendo proibida a entrada nas salas de aula e demais espaços escolares sem a devida autorização, a fim de evitar interferências ao ambiente de aprendizado e visando também a integridade e a segurança dos estudantes e funcionários.</li>
+<li>Manter-se atualizado com as informações divulgadas pelos meios físicos e digitais da escola relacionadas ao desenvolvimento educacional dos estudantes sob sua responsabilidade.</li>
+<li>Orientar os estudantes para que cumpram as normas previstas no Regimento Escolar, neste Código e demais regulamentos.</li>
+<li>Indenizar os danos materiais causados pelo estudante ao patrimônio da Unidade Escolar, dos colaboradores, dos professores ou dos colegas.</li>
+<li>Cumprir pontualmente os prazos e as condições estabelecidas no edital de convocação do processo de matrícula.</li>
+<li>Encaminhar o estudante às aulas de reforço e/ou plantões de dúvida e recuperação quando convocado para tal.</li>
+<li>Providenciar todo o material convencionado necessário ao apropriado desenvolvimento das atividades escolares.</li>
+</ol>`},
+ {id:'etica-proibido-pais',c:'etica',ic:'shield',t:'Ações proibidas aos pais e responsáveis',k:'pais proibido abordar estudante professor sem agendamento fotos vídeos internet bullying',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<h3>Constituem ações proibidas aos pais ou responsáveis</h3>
+<ol start="1">
+<li>Abordar estudantes dentro ou nas imediações da unidade escolar para quaisquer tratativas que não sejam de cumprimento cordial.</li>
+<li>Abordar professores para tratativas de qualquer natureza sem prévio agendamento com a Orientação ou Coordenação Educacionais.</li>
+<li>Usar palavras de baixo calão ou desrespeitar a quaisquer estudantes, pais ou colaboradores.</li>
+<li>Tirar/realizar ou compartilhar fotos, gravações de áudio e/ou vídeo, emitir comentários desairosos, publicar conteúdo ofensivo na internet ou praticar qualquer conduta no ambiente escolar que viole a imagem, a honra e/ou a integridade moral de estudantes, professores, colaboradores e da Instituição, sob pena de adoção das medidas judiciais cabíveis.</li>
+<li>Praticar atos de bullying ou cyberbullying contra estudantes, professores, colaboradores e administradores, mediante a adoção de apelidos pejorativos, xingamentos, práticas discriminatórias ou quaisquer outras atitudes que exponham as pessoas a situações embaraçosas, vexatórias e de constrangimento, na instituição ou fora dela, ou ainda em ambientes virtuais.</li>
+<li>Distribuir e/ou veicular qualquer tipo de informação ou publicação, dentro ou fora da Unidade Escolar e mesmo através da internet, que envolva o nome da escola, da Educação Adventista, de estudantes, professores, colaboradores ou administradores, sem prévia e expressa autorização da administração escolar.</li>
+</ol>`},
+ {id:'etica-faltas-graves',c:'etica',ic:'scale',t:'Faltas ou ocorrências disciplinares graves',k:'falta grave ocorrência grave falsificar assinatura drogas armas brigas reincidência desrespeito sair sem permissão',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<h3>São consideradas faltas ou ocorrências disciplinares graves, dentre outras:</h3>
+<ol start="1">
+<li>Reincidir em atos de indisciplina previstos no Regimento Escolar e neste Código.</li>
+<li>Promover ou participar de brigas no ambiente escolar ou nas imediações.</li>
+<li>Entrar nas salas de aula e demais espaços escolares sem a devida autorização.</li>
+<li>Desrespeitar ou desafiar a autoridade da Administração Escolar, professores e demais colaboradores da unidade escolar.</li>
+<li>Falsificar documentos e/ou assinaturas.</li>
+<li>Utilizar, adquirir, vender, expor à venda, oferecer, guardar ou portar qualquer tipo de substância entorpecente ou tóxica, bem como armas de qualquer espécie, nas dependências e imediações da Unidade Escolar ou usando uniforme escolar.</li>
+<li>Violar a integridade moral, física e psicológica dos estudantes, professores, colaboradores e administradores.</li>
+<li>Causar danos materiais ao patrimônio da Unidade Escolar, dos estudantes, professores, colaboradores e administradores.</li>
+<li>Sair da Unidade Escolar sem permissão expressa da coordenação ou administração escolar.</li>
+<li>Praticar atos discriminatórios, violentos ou bullying, cyberbullying contra estudantes, professores, colaboradores e administradores.</li>
+</ol>`},
+ {id:'etica-medidas',c:'etica',ic:'scale',t:'Medidas pedagógicas e disciplinares',k:'medidas disciplinares sanções advertência ocorrência termo de compromisso conselho tutelar afastamento da sala ressarcimento convocação dos pais',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<h3>Pela inobservância de seus deveres e pela transgressão do Regimento Escolar, Código de Ética e outros regulamentos escolares, os estudantes ou seus responsáveis estarão sujeitos às seguintes medidas pedagógicas e disciplinares a serem aplicadas gradualmente ou não conforme a gravidade dos atos:</h3>
+<ol start="1">
+<li>Diálogo individual com o professor e/ou administração escolar, relembrando e enfatizando as normas regimentais e éticas da Unidade Escolar, com registro de ocorrência do estudante.</li>
+<li>Repreensão ou orientação por escrito, em formulário próprio, feita pelo professor e/ou administração escolar, com termo de ciência do responsável.</li>
+<li>Assinatura de termo de compromisso de ajuste de comportamento e acompanhamento pedagógico pelos pais ou responsáveis.</li>
+<li>Ressarcimento, pelos pais ou responsáveis, de prejuízos materiais causados ao patrimônio da Unidade Escolar ou de terceiros.</li>
+<li>Comunicação ao Conselho Tutelar e demais órgãos competentes acerca das excessivas faltas disciplinares e transgressões, por meio de relatório contendo os procedimentos adotados pela Unidade Escolar com o intuito de solucionar o problema.</li>
+<li>Orientação disciplinar com ações pedagógicas dos educadores, equipe pedagógica, coordenador disciplinar e administração escolar;</li>
+<li>Registro dos fatos ocorridos envolvendo o educando, com assinatura dos pais ou responsáveis, quando menor de idade;</li>
+<li>Comunicado por escrito, com ciência e assinatura dos pais ou responsáveis, quando criança ou adolescente;</li>
+<li>Convocação dos pais ou responsáveis, quando criança ou adolescente, com registro e assinatura, e/ou termo de compromisso;</li>
+<li>Afastamento da sala de aula, ficando o estudante em sala de estudo própria, sob o controle de um supervisor, realizando atividades pedagógicas;</li>
+</ol>`},
+ {id:'etica-processo',c:'etica',ic:'scale',t:'Autoridades escolares e processo disciplinar',k:'recurso recorrer decisão conselho de classe autoridades escolares prazo 3 dias úteis denúncia direção',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<h3>Das autoridades escolares e do processo disciplinar:</h3>
+<blockquote>Quanto à ministração da disciplina escolar, a filosofia da educação adventista entende que “O objetivo da disciplina é ensinar à criança o governo de si mesma. Ela deve desenvolver confiança e autocontrole. Portanto, logo que seja capaz de entender, sua razão deve posicionar-se pela obediência. Que todo o trato com ela seja de tal maneira que se mostre ser justa e razoável obediência. Ela precisa ser ajudada a ver que todas as coisas se acham subordinadas a leis, e que a desobediência conduz finalmente a sofrimento e morte. Quando Deus diz: ‘não farás’, amorosamente Ele nos avisa das consequências da desobediência, a fim de nos livrar de desgraças e perdas” (Educação, p. 287)</blockquote>
+<ol start="1">
+<li>Para efeito deste código de ética, são consideradas autoridades escolares: Professores, Diretores, Vice-Diretores, Coordenadores Pedagógicos, Orientadores, Coordenadores Disciplinares, Capelães, Monitores, e os colaboradores que forem designados para esta função.</li>
+<li>Quando o ato de indisciplina for considerado leve, a autoridade poderá aplicar diretamente as medidas pedagógicas e disciplinares previstas neste código com comunicação imediata às pessoas envolvidas;</li>
+<li>Quando o ato de indisciplina for considerado grave ou gravíssimo o Conselho de Classe se reunirá para analisar o caso e indicar qual medida pedagógica e disciplinar deverá ser aplicada, com a consequente comunicação formal aos envolvidos, aos pais/responsáveis, às autoridades escolares e/ou legais;</li>
+<li>Em ambos os casos, quando o aluno ou seus representantes legais se considerarem prejudicados, poderão recorrer da decisão, por escrito, no prazo de 3 (três) dias úteis, sob pena de não recebimento, contados da comunicação da medida pedagógica e disciplinar;</li>
+<li>O aluno, por si ou por seu responsável, poderá recorrer à Direção Escolar, quando a medida pedagógica e disciplinar for aplicada pelo professor ou pelo responsável direto da ordem ou ao Conselho de Classe quando aplicada pelo Diretor Escolar;</li>
+<li>Sempre que possível, os pais/responsáveis serão comunicados do ato de indisciplina grave/gravíssimo antes da reunião do Conselho de Classe de que fala o item 3, não sendo tal comunicação, no entanto, pré-requisito para a realização da reunião, tendo em vista a comunicação posterior obrigatória e imediata, a eventual urgência das medidas a serem tomadas e eventual dificuldade de contato com os pais/responsáveis;</li>
+<li>Além do recurso previsto neste artigo, cabe o direito à denúncia formal ao Departamento de Educação da Administração Regional da Educação Adventista, por abusos e irregularidades constatadas na Unidade Escolar;</li>
+<li>Quando este Regimento Interno for omisso quanto à resolução de determinada situação, o Conselho de Classe terá autonomia para decidir de acordo com os princípios da filosofia da educação adventista, com os princípios gerais de direito, e como os costumes da comunidade escolar.</li>
+</ol>`},
+ {id:'etica-biblioteca',c:'etica',ic:'book',t:'Regulamento da Biblioteca',k:'regulamento biblioteca cadastro carteirinha sacola empréstimo prazo multa R$ 0,50 reposição R$ 5,00 renovação reserva regras silêncio guarda-volumes computadores terminal web senha biblioteca virtual sophia guia de trabalhos acadêmicos abnt',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<p><i>As bibliotecas da Educação Adventista são organizadas a fim de auxiliar a comunidade escolar nas atividades curriculares e assim contribuir para formação intelectual de maneira a torná-la crítica e capaz de transformações sociais. O foco das atividades da biblioteca será no incentivo ao hábito da leitura, na divulgação da cultura, na construção e normalização de trabalhos acadêmicos.</i></p>
+<h3>Cadastro na biblioteca</h3>
+<p>Ao realizar a matrícula. O estudante será inserido automaticamente no sistema da biblioteca. Para validação deste cadastro, é necessário ler e assinar o regulamento.</p>
+<p>É obrigatória a assinatura do responsável e do estudante; para a Educação Infantil, apenas a assinatura do responsável. Em seguida, o estudante receberá uma carteirinha (Ensino Fundamental - Anos Finais e Ensino Médio) ou uma sacola (Educação Infantil e Ensino Fundamental - Anos Iniciais) com o código de barras para a realização dos empréstimos.</p>
+<p>Colaboradores e pais/responsáveis de estudantes que desejarem utilizar a biblioteca deverão ir até o local, preencher o cadastro e assinar o Regulamento. Para este cadastro, é obrigatória a apresentação do CPF e a indicação de um e-mail válido para contato.</p>
+<h3>Circulação de materiais</h3>
+<p>Para realizar os empréstimos e renovações, é obrigatória a apresentação da carteirinha/sacola. Caso haja perda ou extravio, haverá um custo para a reposição no valor de R$5,00.</p>
+<p>Os materiais da biblioteca devem ser devolvidos na data indicada no comprovante de empréstimo. Caso ocorram atrasos, haverá uma multa de R$0,50 por dia útil (dia de aula) e por material, podendo ser paga/quitada em dinheiro ou com livros em bom estado, sendo que as obras literárias que forem oferecidas como pagamento da multa deverão ser aprovadas pelo colaborador responsável pela biblioteca da respectiva Unidade Escolar. O valor pode ser abonado com apresentação de atestado médico. Esta multa é educativa, tem cunho pedagógico e visa lembrar o usuário de suas responsabilidades junto à biblioteca escolar.</p>
+<p>O usuário com material em atraso ou multa não poderá fazer novos empréstimos, reservas, renovações e haverá cobranças por carta impressa entregue na sala de aula, por e-mail ou por telefone.</p>
+<p>Caso a devolução dos estudantes da Educação Infantil e Ensino Fundamental esteja marcada para um dia de recesso ou feriado, esta deverá ser feita no próximo dia letivo, mesmo que não seja o dia/horário de atividade da turma na biblioteca, assim evitará a multa.</p>
+<p>Todos os materiais têm a possibilidade de renovação desde que não haja reserva. Tanto a renovação como a reserva podem ser realizadas no balcão de empréstimo da biblioteca, pelo telefone ou pela biblioteca virtual.</p>
+<h3>Prazos e quantidades de livros por categoria</h3>
+<table class="tbl"><thead><tr><th>Usuário</th><th style="text-align:right">Prazo</th><th style="text-align:right">Quantidade</th></tr></thead><tbody>
+<tr><td>Estudantes</td><td class="n">7 dias</td><td class="n">3 itens</td></tr>
+<tr><td>Professores</td><td class="n">15 dias</td><td class="n">5 itens</td></tr>
+<tr><td>Funcionários</td><td class="n">15 dias</td><td class="n">3 itens</td></tr>
+<tr><td>Pais/Responsáveis</td><td class="n">15 dias</td><td class="n">3 itens</td></tr>
+</tbody></table>
+<h3>Regras gerais · Estudantes</h3>
+<ul>
+<li>O horário de funcionamento da biblioteca será estabelecido de acordo com a estrutura da Unidade Escolar.</li>
+<li>O estudante deverá estar uniformizado e com autorização de permanência na biblioteca no contraturno. O horário de realização de trabalhos e de estudos não pode exceder a 2 horas.</li>
+<li>A permanência no horário de aulas ocorrerá somente com o professor ou com autorização por escrito.</li>
+<li>As mochilas, as pastas e as sacolas deverão ficar no guarda-volumes ou em local indicado na biblioteca.</li>
+<li>O usuário deverá respeitar o ambiente da biblioteca, cooperando com a limpeza e não se alimentando no local.</li>
+<li>Observar o silêncio, falando apenas o necessário em voz baixa e respeitando a leitura dos demais usuários.</li>
+<li>Não utilizar aparelhos sonoros sem uso de fones de ouvidos.</li>
+<li>Os computadores da biblioteca e os demais suportes digitais de uso individual são destinados à pesquisa e à digitação de trabalhos. Para o uso dos computadores da biblioteca, é necessário fazer o agendamento do horário no balcão de empréstimo.</li>
+</ul>
+<h3>Regras gerais · Professores</h3>
+<ul>
+<li>O professor do Ensino Fundamental - Anos Finais ao Ensino Médio deve agendar horário para leitura e pesquisa dos estudantes e acompanhá-los durante a permanência da turma na biblioteca.</li>
+<li>O professor deve avaliar o material existente na biblioteca e sua pertinência para o desenvolvimento do conteúdo em estudo, fazendo sugestão de outros materiais e fontes.</li>
+<li>Caso precise enviar o estudante para a biblioteca a fim de fazer trabalhos durante o horário da aula, este deve ter a autorização por escrito.</li>
+<li>O professor da Educação Infantil e Ensino Fundamental - Anos Iniciais deve acompanhar a turma nas atividades semanais, ajudando na organização, na disciplina e na seleção de livros.</li>
+<li>Professores, colaboradores e pais/responsáveis não pagarão multas, mas só poderão fazer empréstimos se não houver pendências ou reserva de material.</li>
+</ul>
+<h3>Biblioteca Virtual</h3>
+<p>O acesso à biblioteca virtual pode ser realizado pelo site <a href="https://adventistas.sophia.com.br/Terminal/">https://adventistas.sophia.com.br/Terminal/</a> ou pelo site da Unidade escolar.</p>
+<p>Na busca, digite o título, o nome do autor ou o assunto do material que pretende procurar. Ainda há a opção por categorias, que apresenta uma busca predefinida por grandes áreas do conhecimento, bem como delimitar por ano e por edição. Clicando em cima da capa do título, aparecerão outras informações sobre o material e em quais bibliotecas está disponível no Brasil.</p>
+<h3>Terminal Web</h3>
+<p>Consulte o acervo de livros impressos e digitais, faça reservas e renovações, selecione os títulos favoritos, acompanhe seu perfil com as movimentações de empréstimos e devoluções e muito mais.</p>
+<ul>
+<li>Para consultar o acervo da unidade, basta colocar a sigla da sua unidade escolar e o nome da biblioteca; para consultar o acervo de outras bibliotecas no Brasil, retire o filtro com o nome da sua biblioteca.</li>
+<li>Na busca pode ser digitado o título, o autor ou o assunto que está procurando.</li>
+<li>Quer encontrar apenas livros digitais? Selecione o ícone busca avançada (ao lado da lupa), preencha o campo material com as opções: livro digital ou livro digital infantil e clique na aba buscar.</li>
+<li>Se quiser encontrar outros materiais digitais, vá em Busca Avançada, filtro Material e selecione quais deseja ler.</li>
+<li>Nos carrosséis, é possível visualizar os últimos itens cadastrados e os mais emprestados.</li>
+<li>Em minha seleção, você pode guardar os títulos favoritos encontrados em sua pesquisa. Após concluir sua seleção de títulos, estes poderão ser impressos ou salvos em seu computador ou smartphone.</li>
+<li>Para acessar o seu perfil, digite os números abaixo do código de barras da carteirinha e a senha (senha padrão é a data de nascimento, sem barras DDMMAAAA).</li>
+<li>Aqui estão disponíveis os serviços avisos, histórico de empréstimos, reservas e multas.</li>
+<li>Escolha em qual idioma gostaria de navegar pelo terminal web: Português, Inglês, Espanhol ou Catalão.</li>
+</ul>
+<h3>Guia de trabalhos acadêmicos</h3>
+<p>O Guia apresenta as orientações básicas para a construção de trabalhos de acordo com as regras da ABNT e está disponível no sistema da biblioteca para download. Para acessá-lo, entre em Busca e digite o título (Guia de trabalhos acadêmicos), marque Digital e, assim, poderá baixar no dispositivo de sua preferência e fazer os trabalhos normalizados. Para a realização dos trabalhos, siga estes passos:</p>
+<ul>
+<li><b>IDENTIFICAR</b> - Defina com o professor o tipo de trabalho, a data de entrega, o conteúdo e a delimitação do assunto.</li>
+<li><b>BUSCAR</b> - Verifique as informações de que vai precisar e em qual formato se apresentam: Impressa (livros) ou digital (Internet). Independentemente da fonte, sempre faça a referência de onde retirou as informações.</li>
+<li><b>ANALISAR</b> - Leia as informações coletadas verificando sua pertinência para a construção do texto. Utilize as ideias dos autores em forma de citações (diretas ou indiretas), procedendo assim seu trabalho terá mais credibilidade.</li>
+<li><b>CONFIGURAR</b> - Siga as orientações definidas com o professor para o tipo de trabalho e para normalização (resumo, relatório, apresentações, artigos, resenhas, monografia e demais pesquisas).</li>
+<li><b>COMUNICAR</b> - Apresentação oral ou escrita do trabalho para o professor e demais estudantes.</li>
+<li><b>AVALIAR</b> - Reflita sobre cada etapa da construção do trabalho, o que foi fácil, o que foi difícil para, assim, se preparar para melhorar no próximo trabalho.</li>
+</ul>`},
+ {id:'etica-termo',c:'etica',ic:'doc',t:'Termo de Ciência',k:'termo de ciência assinatura código de ética biblioteca declaração',b:`
+<p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
+<h3>Termo de Ciência · Código de Ética 2026</h3>
+<p>Declaro para os devidos fins que recebi a cópia do Código de Ética da Rede de Escolas Adventistas e estando de pleno acordo com os termos, comprometo-me a cumpri-lo integralmente.</p>
+<p>Nome do Estudante · Unidade Escolar · Data · Assinatura do Estudante · Assinatura do Responsável</p>
+<h3>Termo de Ciência · Biblioteca 2026</h3>
+<p>Concordo com o regulamento do Sistema de Biblioteca da Educação Adventista.</p>
+<p>Nome do usuário (estudante, responsável, funcionário) · Ano, Turma, Professor (somente Educação Infantil e Ensino Fundamental - Anos Iniciais) · Nome do responsável · E-mail · Assinatura do Estudante · Assinatura do Responsável</p>`},
+ {id:'proposta',c:'aprendizagem',ic:'cap',t:'Proposta pedagógica',k:'proposta pedagógica rede adventista ldb ambiente virtual e-class trilha mural secretaria bilíngue perfil',b:`
+<p>A Proposta Pedagógica é o documento oficial da Rede Adventista de Educação, elaborado conforme a LDB e organizado pela equipe pedagógica da Mantenedora. Pode ser consultado no <b>mural da secretaria</b> e trata de filosofia e objetivos da Educação Adventista, perfil do aluno e do professor, programa bilíngue, entre outros temas.</p>
+<p>A Educação Adventista valoriza a formação integral e capacita o estudante a pensar com autonomia e resolver problemas reais, com base nos fundamentos bíblico-cristãos e nos conteúdos científicos.</p>
+<p>No ambiente virtual de aprendizagem (E-Class), o professor propõe desafios, pesquisas e estudos que complementam a sala de aula. É lá também que fica a <b>Trilha de Aprendizagem</b> do estudante, com o roteiro de atividades de cada período.</p>`},
+ {id:'habito-estudo',c:'aprendizagem',ic:'pencil',t:'Hábito de estudo',k:'estudar em casa rotina tarefa motivação aula dada aula estudada',b:`
+<blockquote>“A estes quatro jovens Deus deu o conhecimento e a inteligência em toda cultura e sabedoria.” Daniel 1:17 (ARA)</blockquote>
+<p>Para a Educação Adventista, estudar é mais do que tirar boas notas. A mente é um presente de Deus, e cuidar dela é uma forma de gratidão. Cada hora de estudo desenvolve não só o conhecimento, mas o caráter: disciplina, perseverança, responsabilidade e domínio próprio, as mesmas qualidades que farão do seu filho alguém preparado para servir.</p>
+<p>Daniel e seus amigos não se destacaram na Babilônia por acaso. Eles tinham hábitos firmes, mesmo longe de casa. É isso que queremos construir junto com vocês: estudantes que estudam não porque alguém manda, mas porque entenderam o valor do que aprendem.</p>
+<h3>Como a família pode ajudar</h3>
+<ul>
+<li><b>Um lugar e um horário fixos.</b> Um canto tranquilo, sem celular e sem TV, sempre no mesmo horário. A rotina vence a preguiça.</li>
+<li><b>No mesmo dia.</b> O conteúdo estudado no dia da aula fixa muito mais.</li>
+<li><b>Presença, não substituição.</b> Acompanhe, pergunte e incentive, mas deixe que ele mesmo faça.</li>
+<li><b>Persistência.</b> No começo pode haver resistência. Não desista: o hábito nasce da repetição.</li>
+<li><b>Reconhecimento.</b> Elogie o esforço, não só o resultado. Mostre orgulho!</li>
+</ul>
+<blockquote>Aula dada, aula estudada!</blockquote>`},
+ {id:'tarefas',c:'aprendizagem',ic:'check',t:'Tarefas e trabalhos',k:'tarefa de casa trabalho plágio cola agenda alfabetização nota inteligência artificial ia chatgpt',b:`
+<blockquote>“O que as suas mãos tiverem que fazer, que o façam com toda a sua força...” Eclesiastes 9:10</blockquote>
+<p>Tarefas e trabalhos são parte essencial da aprendizagem e compõem a nota bimestral. Mais do que cumprir uma obrigação, eles ensinam o estudante a se organizar, a pesquisar, a persistir diante da dificuldade e a assumir a responsabilidade pelo que produz.</p>
+<h3>Critérios de avaliação</h3>
+<p>Todo trabalho é avaliado por <b>autoria, originalidade, asseio e dedicação</b>. Plágio e cola anulam a atividade, sem direito a reposição.</p>
+<h3>Inteligência artificial</h3>
+<p>A inteligência artificial é uma das ferramentas mais poderosas do nosso tempo, e a Educação Adventista acredita na tecnologia a serviço da formação. Por isso, queremos que nossos estudantes aprendam a usá-la com inteligência, ética e honestidade.</p>
+<ul>
+<li><b>Usada como apoio, a IA ajuda a aprender:</b> tirar dúvidas, entender um conceito difícil, revisar um texto, organizar ideias ou estudar para uma prova.</li>
+<li><b>Usada como substituta, a IA impede a aprendizagem.</b> Entregar como seu um texto, uma resposta ou um trabalho feito por IA é plágio e recebe o mesmo tratamento: a atividade é anulada, sem direito a reposição.</li>
+<li><b>O professor define as regras de cada atividade.</b> Quando o uso for permitido, o estudante deve informar como usou a ferramenta.</li>
+<li><b>A IA erra.</b> Toda informação deve ser conferida em fontes confiáveis.</li>
+</ul>
+<p>Nosso objetivo é formar pessoas capazes de pensar por si mesmas. A tecnologia deve ampliar a mente do estudante, nunca ocupar o lugar dela.</p>
+<h3>Do 1º ao 5º ano</h3>
+<ul>
+<li>As tarefas são enviadas de segunda a quinta, para formar o hábito de estudo e a responsabilidade.</li>
+<li>Acompanhar não é fazer pelo estudante. Se ele não entendeu, avise a professora pela agenda: ela saberá como ajudar.</li>
+<li>Confira a agenda todos os dias e fique atento às datas de entrega.</li>
+<li>Na alfabetização, o responsável pode ler o enunciado, mas a resposta deve ser construída e escrita pelo estudante.</li>
+</ul>`},
+ {id:'trilha',c:'aprendizagem',ic:'route',t:'Trilha de aprendizagem',k:'e-class sala de aula invertida roteiro semanal quinzenal',b:`
+<p>A trilha é a sala de aula invertida: um roteiro de trabalho na plataforma <b>E-Class</b>, com atividades dentro e fora da sala, opções de leitura, pesquisa e prática. É avaliada por testes, atividades, tarefas e trabalhos.</p>
+<table class="tbl"><tbody>
+<tr><td>Anos Finais (6º ao 9º)</td><td class="n">Semanal no E-Class</td></tr>
+<tr><td>Ensino Médio</td><td class="n">Quinzenal no E-Class</td></tr>
+</tbody></table>`},
+ {id:'calendario',c:'aprendizagem',ic:'cal',t:'Calendário escolar',k:'calendário 2027 datas início das aulas férias recesso feriado bimestre provas avaliações domingo letivo sábado letivo carnaval páscoa olimpíadas mostra dia das mães dia dos pais término',b:`
+<p>O calendário e a sistemática de avaliações existem para que a família possa se organizar e não marcar viagens, consultas ou outras atividades nos dias de avaliação. No Ensino Fundamental Anos Iniciais, o calendário de avaliações é enviado pela professora regente a cada bimestre.</p>
+<div class="subbox"><b>Leve o calendário para a sua agenda</b><p>Assinando, todas as datas entram no seu celular e qualquer mudança feita pelo colégio aparece sozinha.</p><div class="subbtn"><a href="#" data-sub="apple">Assinar no iPhone</a><a href="#" data-sub="google">Assinar no Google Agenda</a><a href="calendario-2027.ics" download>Baixar todas as datas</a></div></div>
+<h3>Bimestres de 2027</h3>
+<table class="tbl"><thead><tr><th>Bimestre</th><th style="text-align:right">Período</th></tr></thead><tbody>
+<tr><td>1º bimestre</td><td class="n">01/02 a 23/04</td></tr>
+<tr><td>2º bimestre</td><td class="n">26/04 a 02/07</td></tr>
+<tr><td>3º bimestre</td><td class="n">02/08 a 01/10</td></tr>
+<tr><td>4º bimestre</td><td class="n">04/10 a 10/12</td></tr>
+</tbody></table>
+<div class="note"><b>Fique atento:</b> alguns sábados à noite e domingos são letivos (datas marcadas como “letivo” abaixo). Nesses dias, a presença conta como dia de aula.</div>
+<h3>Mês a mês</h3>
+<p><small>Toque em <b>Google</b> ou <b>Celular</b> para salvar uma data na sua agenda.</small></p>
+<table class="tbl cal"><tbody>
+<tr><td><b>Janeiro</b><br><small>0 dias letivos</small></td><td><div class="ev"><span><span class="t">01</span> · Confraternização Universal (feriado)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Confraterniza%C3%A7%C3%A3o+Universal+%28feriado%29&amp;dates=20270101%2F20270102&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Confraternização Universal (feriado)">Google</a><a href="#" data-ics="20270101|20270102|Confraternização Universal (feriado)" aria-label="Adicionar ao calendário do celular: Confraternização Universal (feriado)">Celular</a></span></div><div class="ev"><span><span class="t">04 a 29</span> · Recesso escolar</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Recesso+escolar&amp;dates=20270104%2F20270130&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Recesso escolar">Google</a><a href="#" data-ics="20270104|20270130|Recesso escolar" aria-label="Adicionar ao calendário do celular: Recesso escolar">Celular</a></span></div><div class="ev"><span><span class="t">27 a 29</span> · Formação continuada dos docentes</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Forma%C3%A7%C3%A3o+continuada+dos+docentes&amp;dates=20270127%2F20270130&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Formação continuada dos docentes">Google</a><a href="#" data-ics="20270127|20270130|Formação continuada dos docentes" aria-label="Adicionar ao calendário do celular: Formação continuada dos docentes">Celular</a></span></div></td></tr>
+<tr><td><b>Fevereiro</b><br><small>19 dias letivos</small></td><td><div class="ev"><span><span class="t">01</span> · Início do período letivo e do 1º bimestre</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+In%C3%ADcio+do+per%C3%ADodo+letivo+e+do+1%C2%BA+bimestre&amp;dates=20270201%2F20270202&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Início do período letivo e do 1º bimestre">Google</a><a href="#" data-ics="20270201|20270202|Início do período letivo e do 1º bimestre" aria-label="Adicionar ao calendário do celular: Início do período letivo e do 1º bimestre">Celular</a></span></div><div class="ev"><span><span class="t">09</span> · Recesso de Carnaval</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Recesso+de+Carnaval&amp;dates=20270209%2F20270210&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Recesso de Carnaval">Google</a><a href="#" data-ics="20270209|20270210|Recesso de Carnaval" aria-label="Adicionar ao calendário do celular: Recesso de Carnaval">Celular</a></span></div></td></tr>
+<tr><td><b>Março</b><br><small>22 dias letivos</small></td><td><div class="ev"><span><span class="t">26</span> · Paixão de Cristo (feriado)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Paix%C3%A3o+de+Cristo+%28feriado%29&amp;dates=20270326%2F20270327&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Paixão de Cristo (feriado)">Google</a><a href="#" data-ics="20270326|20270327|Paixão de Cristo (feriado)" aria-label="Adicionar ao calendário do celular: Paixão de Cristo (feriado)">Celular</a></span></div><div class="ev"><span><span class="t">28</span> · Páscoa</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+P%C3%A1scoa&amp;dates=20270328%2F20270329&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Páscoa">Google</a><a href="#" data-ics="20270328|20270329|Páscoa" aria-label="Adicionar ao calendário do celular: Páscoa">Celular</a></span></div></td></tr>
+<tr><td><b>Abril</b><br><small>21 dias letivos</small></td><td><div class="ev"><span><span class="t">21</span> · Tiradentes (feriado)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Tiradentes+%28feriado%29&amp;dates=20270421%2F20270422&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Tiradentes (feriado)">Google</a><a href="#" data-ics="20270421|20270422|Tiradentes (feriado)" aria-label="Adicionar ao calendário do celular: Tiradentes (feriado)">Celular</a></span></div><div class="ev"><span><span class="t">23</span> · Término do 1º bimestre</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+T%C3%A9rmino+do+1%C2%BA+bimestre&amp;dates=20270423%2F20270424&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Término do 1º bimestre">Google</a><a href="#" data-ics="20270423|20270424|Término do 1º bimestre" aria-label="Adicionar ao calendário do celular: Término do 1º bimestre">Celular</a></span></div><div class="ev"><span><span class="t">26</span> · Início do 2º bimestre</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+In%C3%ADcio+do+2%C2%BA+bimestre&amp;dates=20270426%2F20270427&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Início do 2º bimestre">Google</a><a href="#" data-ics="20270426|20270427|Início do 2º bimestre" aria-label="Adicionar ao calendário do celular: Início do 2º bimestre">Celular</a></span></div></td></tr>
+<tr><td><b>Maio</b><br><small>20 dias letivos</small></td><td><div class="ev"><span><span class="t">01</span> · Dia do Trabalho (feriado)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Dia+do+Trabalho+%28feriado%29&amp;dates=20270501%2F20270502&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Dia do Trabalho (feriado)">Google</a><a href="#" data-ics="20270501|20270502|Dia do Trabalho (feriado)" aria-label="Adicionar ao calendário do celular: Dia do Trabalho (feriado)">Celular</a></span></div><div class="ev"><span><span class="t">02</span> · Projeto Dia das Mães · domingo letivo</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Projeto+Dia+das+M%C3%A3es+%C2%B7+domingo+letivo&amp;dates=20270502%2F20270503&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Projeto Dia das Mães · domingo letivo">Google</a><a href="#" data-ics="20270502|20270503|Projeto Dia das Mães · domingo letivo" aria-label="Adicionar ao calendário do celular: Projeto Dia das Mães · domingo letivo">Celular</a></span></div><div class="ev"><span><span class="t">27</span> · Corpus Christi (feriado)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Corpus+Christi+%28feriado%29&amp;dates=20270527%2F20270528&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Corpus Christi (feriado)">Google</a><a href="#" data-ics="20270527|20270528|Corpus Christi (feriado)" aria-label="Adicionar ao calendário do celular: Corpus Christi (feriado)">Celular</a></span></div><div class="ev"><span><span class="t">28</span> · Recesso escolar</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Recesso+escolar&amp;dates=20270528%2F20270529&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Recesso escolar">Google</a><a href="#" data-ics="20270528|20270529|Recesso escolar" aria-label="Adicionar ao calendário do celular: Recesso escolar">Celular</a></span></div></td></tr>
+<tr><td><b>Junho</b><br><small>24 dias letivos</small></td><td><div class="ev"><span><span class="t">13</span> · Oscar · domingo letivo</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Oscar+%C2%B7+domingo+letivo&amp;dates=20270613%2F20270614&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Oscar · domingo letivo">Google</a><a href="#" data-ics="20270613|20270614|Oscar · domingo letivo" aria-label="Adicionar ao calendário do celular: Oscar · domingo letivo">Celular</a></span></div></td></tr>
+<tr><td><b>Julho</b><br><small>2 dias letivos</small></td><td><div class="ev"><span><span class="t">02</span> · Término do 2º bimestre</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+T%C3%A9rmino+do+2%C2%BA+bimestre&amp;dates=20270702%2F20270703&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Término do 2º bimestre">Google</a><a href="#" data-ics="20270702|20270703|Término do 2º bimestre" aria-label="Adicionar ao calendário do celular: Término do 2º bimestre">Celular</a></span></div><div class="ev"><span><span class="t">05 a 31</span> · Recesso escolar</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Recesso+escolar&amp;dates=20270705%2F20270801&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Recesso escolar">Google</a><a href="#" data-ics="20270705|20270801|Recesso escolar" aria-label="Adicionar ao calendário do celular: Recesso escolar">Celular</a></span></div><div class="ev"><span><span class="t">28 a 30</span> · Formação docente</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Forma%C3%A7%C3%A3o+docente&amp;dates=20270728%2F20270731&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Formação docente">Google</a><a href="#" data-ics="20270728|20270731|Formação docente" aria-label="Adicionar ao calendário do celular: Formação docente">Celular</a></span></div></td></tr>
+<tr><td><b>Agosto</b><br><small>25 dias letivos</small></td><td><div class="ev"><span><span class="t">02</span> · Reinício das aulas e início do 3º bimestre</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Rein%C3%ADcio+das+aulas+e+in%C3%ADcio+do+3%C2%BA+bimestre&amp;dates=20270802%2F20270803&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Reinício das aulas e início do 3º bimestre">Google</a><a href="#" data-ics="20270802|20270803|Reinício das aulas e início do 3º bimestre" aria-label="Adicionar ao calendário do celular: Reinício das aulas e início do 3º bimestre">Celular</a></span></div><div class="ev"><span><span class="t">15</span> · Olimpíadas Escolares · domingo letivo</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Olimp%C3%ADadas+Escolares+%C2%B7+domingo+letivo&amp;dates=20270815%2F20270816&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Olimpíadas Escolares · domingo letivo">Google</a><a href="#" data-ics="20270815|20270816|Olimpíadas Escolares · domingo letivo" aria-label="Adicionar ao calendário do celular: Olimpíadas Escolares · domingo letivo">Celular</a></span></div><div class="ev"><span><span class="t">21</span> · Olimpíadas Escolares · sábado à noite letivo</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Olimp%C3%ADadas+Escolares+%C2%B7+s%C3%A1bado+%C3%A0+noite+letivo&amp;dates=20270821%2F20270822&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Olimpíadas Escolares · sábado à noite letivo">Google</a><a href="#" data-ics="20270821|20270822|Olimpíadas Escolares · sábado à noite letivo" aria-label="Adicionar ao calendário do celular: Olimpíadas Escolares · sábado à noite letivo">Celular</a></span></div><div class="ev"><span><span class="t">22</span> · Projeto Dia dos Pais · domingo letivo</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Projeto+Dia+dos+Pais+%C2%B7+domingo+letivo&amp;dates=20270822%2F20270823&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Projeto Dia dos Pais · domingo letivo">Google</a><a href="#" data-ics="20270822|20270823|Projeto Dia dos Pais · domingo letivo" aria-label="Adicionar ao calendário do celular: Projeto Dia dos Pais · domingo letivo">Celular</a></span></div></td></tr>
+<tr><td><b>Setembro</b><br><small>20 dias letivos</small></td><td><div class="ev"><span><span class="t">07</span> · Independência do Brasil (feriado)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Independ%C3%AAncia+do+Brasil+%28feriado%29&amp;dates=20270907%2F20270908&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Independência do Brasil (feriado)">Google</a><a href="#" data-ics="20270907|20270908|Independência do Brasil (feriado)" aria-label="Adicionar ao calendário do celular: Independência do Brasil (feriado)">Celular</a></span></div></td></tr>
+<tr><td><b>Outubro</b><br><small>20 dias letivos</small></td><td><div class="ev"><span><span class="t">01</span> · Término do 3º bimestre</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+T%C3%A9rmino+do+3%C2%BA+bimestre&amp;dates=20271001%2F20271002&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Término do 3º bimestre">Google</a><a href="#" data-ics="20271001|20271002|Término do 3º bimestre" aria-label="Adicionar ao calendário do celular: Término do 3º bimestre">Celular</a></span></div><div class="ev"><span><span class="t">04</span> · Início do 4º bimestre</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+In%C3%ADcio+do+4%C2%BA+bimestre&amp;dates=20271004%2F20271005&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Início do 4º bimestre">Google</a><a href="#" data-ics="20271004|20271005|Início do 4º bimestre" aria-label="Adicionar ao calendário do celular: Início do 4º bimestre">Celular</a></span></div><div class="ev"><span><span class="t">11</span> · Mostra Cultural e Científica (Ed. Infantil, Fundamental, Médio e Profissional)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Mostra+Cultural+e+Cient%C3%ADfica+%28Ed.+Infantil%2C+Fundamental%2C+M%C3%A9dio+e+Profissional%29&amp;dates=20271011%2F20271012&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Mostra Cultural e Científica (Ed. Infantil, Fundamental, Médio e Profissional)">Google</a><a href="#" data-ics="20271011|20271012|Mostra Cultural e Científica (Ed. Infantil, Fundamental, Médio e Profissional)" aria-label="Adicionar ao calendário do celular: Mostra Cultural e Científica (Ed. Infantil, Fundamental, Médio e Profissional)">Celular</a></span></div><div class="ev"><span><span class="t">11</span> · Dia do Professor, antecipado do dia 15</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Dia+do+Professor%2C+antecipado+do+dia+15&amp;dates=20271011%2F20271012&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Dia do Professor, antecipado do dia 15">Google</a><a href="#" data-ics="20271011|20271012|Dia do Professor, antecipado do dia 15" aria-label="Adicionar ao calendário do celular: Dia do Professor, antecipado do dia 15">Celular</a></span></div><div class="ev"><span><span class="t">12</span> · N. S. Aparecida e Dia da Criança (feriado)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+N.+S.+Aparecida+e+Dia+da+Crian%C3%A7a+%28feriado%29&amp;dates=20271012%2F20271013&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: N. S. Aparecida e Dia da Criança (feriado)">Google</a><a href="#" data-ics="20271012|20271013|N. S. Aparecida e Dia da Criança (feriado)" aria-label="Adicionar ao calendário do celular: N. S. Aparecida e Dia da Criança (feriado)">Celular</a></span></div></td></tr>
+<tr><td><b>Novembro</b><br><small>19 dias letivos</small></td><td><div class="ev"><span><span class="t">02</span> · Finados (feriado)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Finados+%28feriado%29&amp;dates=20271102%2F20271103&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Finados (feriado)">Google</a><a href="#" data-ics="20271102|20271103|Finados (feriado)" aria-label="Adicionar ao calendário do celular: Finados (feriado)">Celular</a></span></div><div class="ev"><span><span class="t">15</span> · Proclamação da República (feriado)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Proclama%C3%A7%C3%A3o+da+Rep%C3%BAblica+%28feriado%29&amp;dates=20271115%2F20271116&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Proclamação da República (feriado)">Google</a><a href="#" data-ics="20271115|20271116|Proclamação da República (feriado)" aria-label="Adicionar ao calendário do celular: Proclamação da República (feriado)">Celular</a></span></div><div class="ev"><span><span class="t">18</span> · Aniversário de Ivatuba (feriado)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Anivers%C3%A1rio+de+Ivatuba+%28feriado%29&amp;dates=20271118%2F20271119&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Aniversário de Ivatuba (feriado)">Google</a><a href="#" data-ics="20271118|20271119|Aniversário de Ivatuba (feriado)" aria-label="Adicionar ao calendário do celular: Aniversário de Ivatuba (feriado)">Celular</a></span></div><div class="ev"><span><span class="t">19</span> · Recesso escolar</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Recesso+escolar&amp;dates=20271119%2F20271120&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Recesso escolar">Google</a><a href="#" data-ics="20271119|20271120|Recesso escolar" aria-label="Adicionar ao calendário do celular: Recesso escolar">Celular</a></span></div><div class="ev"><span><span class="t">20</span> · Dia da Consciência Negra e de Zumbi (feriado)</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Dia+da+Consci%C3%AAncia+Negra+e+de+Zumbi+%28feriado%29&amp;dates=20271120%2F20271121&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Dia da Consciência Negra e de Zumbi (feriado)">Google</a><a href="#" data-ics="20271120|20271121|Dia da Consciência Negra e de Zumbi (feriado)" aria-label="Adicionar ao calendário do celular: Dia da Consciência Negra e de Zumbi (feriado)">Celular</a></span></div><div class="ev"><span><span class="t">28</span> · Noite de autógrafos · domingo letivo</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Noite+de+aut%C3%B3grafos+%C2%B7+domingo+letivo&amp;dates=20271128%2F20271129&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Noite de autógrafos · domingo letivo">Google</a><a href="#" data-ics="20271128|20271129|Noite de autógrafos · domingo letivo" aria-label="Adicionar ao calendário do celular: Noite de autógrafos · domingo letivo">Celular</a></span></div></td></tr>
+<tr><td><b>Dezembro</b><br><small>8 dias letivos</small></td><td><div class="ev"><span><span class="t">10</span> · Término do período letivo</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+T%C3%A9rmino+do+per%C3%ADodo+letivo&amp;dates=20271210%2F20271211&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Término do período letivo">Google</a><a href="#" data-ics="20271210|20271211|Término do período letivo" aria-label="Adicionar ao calendário do celular: Término do período letivo">Celular</a></span></div><div class="ev"><span><span class="t">13 a 31</span> · Recesso escolar</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Recesso+escolar&amp;dates=20271213%2F20280101&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Recesso escolar">Google</a><a href="#" data-ics="20271213|20280101|Recesso escolar" aria-label="Adicionar ao calendário do celular: Recesso escolar">Celular</a></span></div><div class="ev"><span><span class="t">25</span> · Natal</span><span class="add"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Col%C3%A9gio+Adventista+do+Paran%C3%A1%3A+Natal&amp;dates=20271225%2F20271226&amp;details=Calend%C3%A1rio+escolar+2027+%C2%B7+Manual+da+Fam%C3%ADlia" aria-label="Adicionar ao Google Agenda: Natal">Google</a><a href="#" data-ics="20271225|20271226|Natal" aria-label="Adicionar ao calendário do celular: Natal">Celular</a></span></div></td></tr>
+</tbody></table>
+<p><small>Total de 200 dias letivos. Calendário 2027 aprovado em 10 de outubro de 2026.</small></p>
+<div class="note"><b>Calendário Descritivo Pedagógico 2027</b> (datas de provas e trabalhos por série): <span class="pend">a inserir</span></div>`},
+ {id:'avaliacao',c:'aprendizagem',ic:'chart',t:'Sistema de avaliação',k:'nota parecer descritivo boletim portal média 7 retenção reprovação',b:`
+<h3>Educação Infantil e 1º ano</h3>
+<p>Avaliação periódica com instrumentos diagnósticos, processuais e registros diários. Os níveis de aprendizagem são registrados em <b>Parecer Descritivo</b>, divulgado bimestralmente no Portal.</p>
+<h3>2º ano ao Ensino Médio</h3>
+<p>Instrumentos variados: provas escritas e diagnósticas, trabalhos individuais e em grupo, pesquisas, listas, apresentações orais, mapas conceituais, seminários e outros.</p>
+<p>Notas bimestrais por componente curricular, de 0 a 10, com uma casa decimal, divulgadas no boletim pelo Portal (ou na secretaria, se solicitado).</p>
+<div class="note"><b>Art. 90.</b> É retido, a partir do 2º ano do Fundamental, no Médio e no Técnico, o estudante que obtiver, após a recuperação, nota final inferior a <b>7,0</b> no componente curricular e/ou frequência inferior a <b>75%</b> das horas letivas.</div>`},
+ {id:'composicao-nota',c:'aprendizagem',ic:'chart',t:'Como a nota é composta',k:'processo avaliativo peso prova trabalho interdisciplinar tarefas avaliação formativa recuperação média bimestral',b:`
+<p>Tarefas, trabalho interdisciplinar, provas e superação/recuperação compõem a nota bimestral e devem ser acompanhados pelo calendário descritivo pedagógico (ou pelo calendário da professora regente, nos Anos Iniciais).</p>
+<table class="tbl"><thead><tr><th>Instrumento</th><th style="text-align:right">Valor</th><th style="text-align:right">Peso</th></tr></thead><tbody>
+<tr><td>Prova bimestral*</td><td class="n">10,0</td><td class="n">4</td></tr>
+<tr><td>Trabalho interdisciplinar</td><td class="n">10,0</td><td class="n">2</td></tr>
+<tr><td>Desenvolvimento das tarefas/atividades</td><td class="n">10,0</td><td class="n">2</td></tr>
+<tr><td>Avaliação formativa</td><td class="n">10,0</td><td class="n">2</td></tr>
+<tr><td><b>Média bimestral</b></td><td class="n">10,0</td><td class="n">10</td></tr>
+</tbody></table>
+<p><small>*A superação/recuperação tem o mesmo valor e peso da prova bimestral (10,0 e peso 4). Prevalece a maior nota entre as duas.</small></p>
+<h3>O que é a avaliação formativa?</h3>
+<p>É uma avaliação de <b>uma única questão</b>, construída a partir de um problema real ou próximo da realidade do estudante. Em vez de apenas lembrar o conteúdo, ele precisa <b>analisar a situação, propor uma solução e defender a sua resposta</b> com o que aprendeu nas aulas.</p>
+<p>Ela segue a metodologia da Aprendizagem Baseada em Problemas (PBL, na sigla em inglês) e avalia aquilo que mais importa para a vida: raciocínio, argumentação, criatividade e capacidade de aplicar o conhecimento. Não há uma única resposta decorada; vale a qualidade do pensamento.</p>
+<div class="note">Em <b>Arte, Ensino Religioso e Educação Física</b>, 80% da nota bimestral vem das atividades avaliativas propostas pelo próprio professor e 20% do trabalho interdisciplinar.</div>`},
+ {id:'atestados',c:'aprendizagem',ic:'doc',t:'Faltas em dias de prova',k:'atestado médico doença luto 48 horas segunda chamada prova perdida',b:`
+<p>A participação em todas as provas marcadas é <b>obrigatória</b>. Nos casos abaixo, o estudante pode fazer a prova de superação/recuperação como nota oficial:</p>
+<ul>
+<li><b>Doença:</b> apresentar ao SOE o atestado médico em até <b>48 horas</b> após a volta às aulas.</li>
+<li><b>Luto familiar:</b> apresentar justificativa por escrito ao SOE em até <b>48 horas</b> após a volta às aulas.</li>
+</ul>`},
+ {id:'recuperacao',c:'aprendizagem',ic:'redo',t:'Recuperação',k:'recuperação paralela bimestral superação redação reescrita nota maior',b:`
+<p>Todos os estudantes participam da recuperação, que acontece ao longo do bimestre como oportunidade de revisar, recuperar e superar a aprendizagem e a nota.</p>
+<ul>
+<li>A recuperação tem o mesmo valor da avaliação bimestral, e <b>prevalece a maior nota</b>.</li>
+<li>É feita por bimestre, não ao fim do ano: são quatro chances de recuperar, em vez de uma só.</li>
+<li>Organizada por componente curricular.</li>
+<li><b>Redação:</b> reescrita de uma das propostas do bimestre, indicada pelo professor.</li>
+<li><b>Arte, Ensino Religioso e Educação Física:</b> feita em aula, no dia marcado pelo professor.</li>
+</ul>`},
+ {id:'frequencia',c:'aprendizagem',ic:'check',t:'Frequência mínima',k:'faltas presença 75% 60% abono justificada',b:`
+<table class="tbl"><tbody>
+<tr><td>Educação Infantil</td><td class="n">mínimo 60% dos dias letivos</td></tr>
+<tr><td>Ensino Fundamental e Médio</td><td class="n">mínimo 75% dos dias letivos</td></tr>
+</tbody></table>
+<div class="note">Faltas justificadas não são abonadas. A justificativa apenas garante acesso às atividades pedagógicas.</div>`},
+ {id:'tecnico',c:'programas',ic:'code',t:'Técnico em Informática',k:'curso técnico integrado ensino médio tecnologia programação redes laboratório maker robótica competições mercado de trabalho',b:`
+<p>A tecnologia está presente em todas as profissões, e o mercado procura cada vez mais pessoas que saibam criar, programar e resolver problemas com ela. Pensando nisso, desde 2024 o Colégio Adventista do Paraná oferece o <b>curso Técnico em Informática integrado ao Ensino Médio</b>: o estudante conclui o Ensino Médio já com uma formação técnica reconhecida, pronto para o mercado de trabalho, para a universidade ou para empreender.</p>
+<h3>O que o estudante aprende</h3>
+<p>Desenvolvimento de sistemas, aplicativos e websites; redes e infraestrutura; segurança da informação; e criação de soluções digitais para empresas, comércio e marketing.</p>
+<h3>Aprender fazendo</h3>
+<ul>
+<li><b>Laboratórios de informática avançados</b>, com equipamentos preparados para programação, redes e desenvolvimento.</li>
+<li><b>Laboratório Maker</b>, para colocar a mão na massa: prototipar, construir e testar ideias.</li>
+<li><b>Robótica e competições</b>, em que os estudantes trabalham em equipe, enfrentam desafios reais e representam o colégio.</li>
+</ul>
+<p>Tudo isso com a educação integral baseada nos princípios cristãos, que forma profissionais competentes e éticos, preparados para os desafios de hoje e para a eternidade.</p>`},
+ {id:'bilingue',c:'programas',ic:'globe',t:'Contraturno Bilíngue',k:'inglês bilíngue contraturno maker vivências educação infantil anos iniciais 5º ano',b:`
+<p>O Contraturno Bilíngue atende as crianças da <b>Educação Infantil ao 5º ano</b> e ensina disciplinas como Geografia, Ciências, Matemática e Artes em inglês, de forma lúdica e adaptada a cada idade.</p>
+<p>A proposta é baseada em <b>vivências</b>: brincar, interagir, explorar e conversar naturalmente, criando situações reais de comunicação em que o inglês faz sentido para a criança.</p>
+<p>O colégio é referência pela qualidade dos professores, pelos eventos bilíngues, pela metodologia Maker e pelo alto desenvolvimento linguístico dos alunos.</p>`},
+ {id:'high-school',c:'programas',ic:'cap',t:'High School',k:'griggs gia dupla certificação americano inglês 9º ano',b:`
+<p>Vinculado à <b>Griggs International Academy (GIA)</b>, o programa oferece a partir do 9º ano matérias do Ensino Médio americano, além do currículo brasileiro, possibilitando <b>dupla certificação</b> ao concluir o Ensino Médio.</p>
+<p>As aulas são em imersão no inglês: apresentações, textos e interações em classe, vivenciando a cultura norte-americana.</p>`},
+ {id:'paaeb',c:'programas',ic:'chart',t:'PAAEB',k:'avaliação da rede 5º ano 9º ano 2º ano médio diagnóstico',b:`
+<p>Programa de Avaliação da Educação Básica da Rede Adventista. Oferece um diagnóstico em Língua Portuguesa (leitura e interpretação) e Matemática (resolução de problemas).</p>
+<ul>
+<li>Fazem a prova: 5º ano, 9º ano e 2º ano do Ensino Médio (este também em Geografia, História, Física, Química e Biologia).</li>
+<li>Uma vez por ano, no horário de aula. O período de 2027 será comunicado aos alunos e às famílias.</li>
+<li>Alunos, pais e professores respondem a um questionário complementar.</li>
+</ul>`},
+ {id:'saidas-pedagogicas',c:'programas',ic:'map',t:'Saídas pedagógicas',k:'passeio excursão autorização custo',b:`
+<p>A escola realiza saídas pedagógicas e recreativas, com custo individual não incluído na mensalidade.</p>
+<div class="note">O estudante só participa com <b>autorização por escrito</b> dos responsáveis (ou da preceptoria, para alunos residentes).</div>`},
+ {id:'intercambio',c:'programas',ic:'plane',t:'Intercâmbio',k:'intercâmbio inglês viagem 12 anos imersão',b:`
+<p>Para estudantes com mais de 12 anos, a Educação Adventista oferece o Intercâmbio Cultural e Linguístico anual, de 16 dias, em imersão no inglês. Roteiro e condições são apresentados em reunião com os pais.</p>
+<p>Alunos menores podem fazer adesão antecipada, pagando em pequenas parcelas até atingir a idade mínima.</p>`},
+ {id:'cursos-livres',c:'programas',ic:'music',t:'Cursos livres',k:'esarte música instrumento coral canto atlética esporte escola de esportes',b:`
+<p>Acontecem no contraturno e são contratados diretamente com o setor responsável.</p>
+<h3>ESARTE · Escola Adventista de Artes</h3>
+<p>21 opções de cursos de instrumentos, canto, musicalização infantil e percepção musical, além de banda sinfônica e mais de 300 vozes em coros como Canto Jovem, Novo Canto, Coral do SALT, Coral Infantil e Expressão de Vida.</p>
+<p>WhatsApp: <a href="https://wa.me/554432368096">(44) 3236-8096</a></p>
+<h3>Atlética · Escola de Esportes</h3>
+<p>Aulas em diversas modalidades esportivas.</p>
+<p>WhatsApp: <a href="https://wa.me/5544997003512">(44) 99700-3512</a></p>`}
+];
+const QUICK = ['horario-aulas','uniforme','atrasos','cantina','avaliacao','atendimento'];
+/* ===== fim do conteúdo ===== */
+
+document.querySelectorAll('.ano').forEach(e=>e.textContent=ANO);
+const $=id=>document.getElementById(id);
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const strip=h=>h.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+const esc=s=>s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const icon=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${IC[k]||IC.doc}</svg>`;
+S.forEach(s=>{s.txt=strip(s.b);s.n=norm(s.t+' '+s.k+' '+s.txt);s.cat=CATS.find(c=>c.id===s.c).t});
+let cat='todos';
+
+$('quick').innerHTML=QUICK.map(id=>{const s=S.find(x=>x.id===id);return `<button data-id="${id}">${s.t}</button>`}).join('');
+$('cats').innerHTML=[{id:'todos',t:'Todos os temas'},...CATS].map(c=>`<button data-c="${c.id}" aria-pressed="${c.id===cat}">${c.t}</button>`).join('');
+
+const IMG={'administrativo-fap':'administrativo-fap','administrativo-colegio':'administrativo-colegio','editorial':'editorial', 'educacao-adventista':'educacao-adventista', 'missao':'missao', 'pilares':'pilares', 'estrutura':'estrutura', 'canais':'canais', 'documentacao':'documentacao', 'horario-secretaria':'horario-secretaria', 'horario-aulas':'horario-aulas', 'atrasos':'atrasos', 'frequencia':'frequencia', 'saidas':'saidas', 'seguranca':'seguranca', 'estacionamento':'estacionamento', 'transporte':'transporte', 'material':'material', 'uniforme':'uniforme', 'brinquedos':'brinquedos', 'aniversarios':'aniversarios', 'atendimento':'atendimento', 'reuniao-pais':'reuniao-pais', 'biblioteca-digital':'biblioteca-digital', 'visitacao':'visitacao', 'proposta':'proposta', 'habito-estudo':'habito-estudo', 'tarefas':'tarefas', 'trilha':'trilha', 'avaliacao':'avaliacao', 'composicao-nota':'composicao-nota', 'atestados':'atestados', 'recuperacao':'recuperacao', 'tecnico':'tecnico', 'bilingue':'bilingue', 'high-school':'high-school', 'saidas-pedagogicas':'saidas-pedagogicas', 'intercambio':'intercambio', 'etica-orientacoes':'etica-orientacoes'};
+const GRAD={'boas-vindas':['#0c2357','#1d4aa8'],'equipe':['#13337a','#2f63d6'],'comunicacao':['#0d4552','#1b8a8f'],'rotina':['#163a86','#3b72dc'],'etica':['#2c2366','#5547b0'],'aprendizagem':['#0b4a3b','#1d8a68'],'programas':['#6b2f0a','#c9741c']};
+const thumb=s=>IMG[s.id]?`<img src="img/${IMG[s.id]}.webp" alt="" loading="lazy">`:`<div class="fb" style="--g1:${GRAD[s.c][0]};--g2:${GRAD[s.c][1]}">${icon(s.ic)}</div>`;
+function snippet(s,terms){
+  if(!terms.length) return esc(s.txt.slice(0,110))+(s.txt.length>110?'…':'');
+  const nt=norm(s.txt);let i=-1;
+  for(const t of terms){i=nt.indexOf(t);if(i>=0)break}
+  let out=i<0?s.txt.slice(0,110):(i>40?'…':'')+s.txt.slice(Math.max(0,i-40),i+90)+'…';
+  out=esc(out);
+  for(const t of terms){
+    const nOut=norm(out);let res='',last=0,j;
+    while((j=nOut.indexOf(t,last))>=0){res+=out.slice(last,j)+'<mark>'+out.slice(j,j+t.length)+'</mark>';last=j+t.length}
+    out=res+out.slice(last);
+  }
+  return out;
+}
+function render(){
+  const raw=$('q').value.trim();$('sbox').classList.toggle('has',!!raw);
+  const terms=norm(raw).split(/\s+/).filter(t=>t.length>1);$('list').classList.toggle('q',!!terms.length);
+  let items=S.filter(s=>(cat==='todos'||s.c===cat)&&terms.every(t=>s.n.includes(t)));
+  if(terms.length) items.sort((a,b)=>(norm(b.t+b.k).includes(terms[0])?1:0)-(norm(a.t+a.k).includes(terms[0])?1:0));
+  $('status').textContent=terms.length?`${items.length} ${items.length===1?'resultado':'resultados'} para “${raw}”`:`${items.length} temas no manual`;
+  const card=s=>`<button class="card" data-id="${s.id}"><div class="th">${thumb(s)}</div><div class="cb"><b>${s.t}</b><span>${snippet(s,terms)}</span></div></button>`;
+  if(!items.length){$('list').innerHTML=`<div class="empty">Nada encontrado. Tente outra palavra, como “prova”, “horário” ou “uniforme”, ou fale com a secretaria: (44) 3236-8001.</div>`;return}
+  if(terms.length||cat!=='todos'){$('list').innerHTML=`<div class="grid">${items.map(card).join('')}</div>`;return}
+  $('list').innerHTML=CATS.map(c=>{const g=items.filter(s=>s.c===c.id);return g.length?`<section class="grp"><h2>${c.t} <i>${g.length} temas</i></h2><div class="grid">${g.map(card).join('')}</div></section>`:''}).join('');
+}
+let order=S;
+function open(id){
+  const i=S.findIndex(s=>s.id===id);if(i<0)return close(true);
+  const s=S[i];
+  $('pcat').textContent=s.cat;$('ptitle').textContent=s.t;$('pbody').innerHTML=s.b;$('pimg').innerHTML=IMG[s.id]?`<img class="bg" src="img/${IMG[s.id]}.webp" alt=""><img src="img/${IMG[s.id]}.webp" alt="">`:thumb(s);
+  const pv=S[i-1],nx=S[i+1];
+  $('prev').disabled=!pv;$('next').disabled=!nx;
+  $('prev').innerHTML=pv?`← Anterior<b>${pv.t}</b>`:'';$('prev').dataset.id=pv?pv.id:'';
+  $('next').innerHTML=nx?`Próximo →<b>${nx.t}</b>`:'';$('next').dataset.id=nx?nx.id:'';
+  $('sheet').classList.add('on');document.body.style.overflow='hidden';$('panel').scrollTop=0;
+  $('copy').textContent='Copiar link';
+  if(location.hash!=='#'+id) location.hash=id;
+  $('close').focus();
+}
+function close(keep){
+  $('sheet').classList.remove('on');document.body.style.overflow='';
+  if(!keep&&location.hash){history.replaceState(null,'',location.pathname+location.search);}
+}
+function route(){const h=location.hash.slice(1);if(h&&S.some(s=>s.id===h))open(h);else if(['temas','contatos'].includes(h)||!h)close(true)}
+
+document.addEventListener('click',e=>{
+  const c=e.target.closest('[data-id]');if(c&&c.dataset.id){open(c.dataset.id);return}
+  const k=e.target.closest('[data-c]');if(k){cat=k.dataset.c;document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cat));render()}
+});
+$('q').addEventListener('input',()=>{render();if($('q').value.trim())$('temas').scrollIntoView({block:'start',behavior:'smooth'})});
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'){const f=document.querySelector('#list .card');if(f)open(f.dataset.id)}});
+$('clr').addEventListener('click',()=>{$('q').value='';render();$('q').focus()});
+$('close').addEventListener('click',()=>close());$('back').addEventListener('click',()=>close());$('scrim').addEventListener('click',()=>close());
+document.addEventListener('keydown',e=>{if(!$('sheet').classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight'&&$('next').dataset.id)open($('next').dataset.id);if(e.key==='ArrowLeft'&&$('prev').dataset.id)open($('prev').dataset.id)});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('copy').textContent='Link copiado'}catch(err){$('copy').textContent='Copie da barra de endereço'}});
+window.addEventListener('hashchange',route);
+
+/* ---- Leia (prévia sem IA: busca local no manual) ---- */
+const STOP=new Set('a o e de da do das dos em no na nos nas um uma para por com que como qual quais quando onde meu minha meus minhas filho filha posso pode tem ter se sobre e o ao aos é eu voce vocês voces escola colegio'.split(' '));
+const msgs=$('msgs');
+function say(html,who){const d=document.createElement('div');d.className='m '+who;d.innerHTML=html;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight}
+function leia(html,pose){
+  msgs.querySelectorAll('.hello').forEach(x=>x.classList.add('old'));
+  const d=document.createElement('div');d.className='hello';
+  d.innerHTML='<img src="leia-'+pose+'.webp" alt=""><div class="m l">'+html+'</div>';
+  msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d;
+}
+const hist=[];
+const SEC='Para essa dúvida, fale com a secretaria: <b class="t">(44) 3236-8001</b><br><a href="tel:+554432368001">Ligar para a secretaria</a>';
+const fmt=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
+function localAnswer(q,think){
+  think.remove();
+  const terms=norm(q).replace(/[^a-z0-9\s]/g,' ').split(/\s+/).filter(t=>t.length>2&&!STOP.has(t));
+  const sc=S.map(s=>{let p=0;const head=norm(s.t+' '+s.k);for(const t of terms){const r=t.slice(0,Math.max(4,t.length-2));if(head.includes(r))p+=3;else if(s.n.includes(r))p+=1}return{s,p}}).filter(x=>x.p>0).sort((a,b)=>b.p-a.p).slice(0,3);
+  if(!terms.length||!sc.length||sc[0].p<2){leia('Não encontrei isso no Manual da Família. '+SEC,'aponta');return}
+  leia('Encontrei no manual:'+sc.map(x=>'<button class="lk" data-id="'+x.s.id+'">'+esc(x.s.t)+' →</button>').join(''),'apresenta');
+}
+async function answer(q){
+  const think=leia('<span class="dots">Deixa eu ver no manual</span>','pensa');
+  const started=Date.now();
+  try{
+    const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),20000);
+    const r=await fetch('/api/leia',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({q,hist}),signal:ctl.signal});
+    clearTimeout(to);
+    if(!r.ok) throw new Error('http '+r.status);
+    const d=await r.json(); if(!d.resposta) throw new Error('vazio');
+    const wait=Math.max(0,600-(Date.now()-started)); await new Promise(res=>setTimeout(res,wait));
+    think.remove();
+    const btns=(d.temas||[]).map(x=>'<button class="lk" data-id="'+esc(x.id)+'">'+esc(x.t)+' →</button>').join('');
+    leia(fmt(d.resposta)+(d.encontrado?btns:'<br><br>'+SEC),d.encontrado?'apresenta':'aponta');
+    hist.push({role:'user',content:q},{role:'assistant',content:d.resposta});
+    if(hist.length>8) hist.splice(0,hist.length-8);
+  }catch(e){ localAnswer(q,think); }
+}
+function openChat(){$('chat').classList.add('on');$('leiaBtn').style.display='none';if(!msgs.children.length){leia('Oi! Eu sou a Leia 😊 Pode me perguntar qualquer coisa sobre o Manual da Família.','comemora')}$('cin').focus()}
+$('sug').innerHTML=['Qual o horário de entrada?','Pode usar chinelo?','Como funciona a recuperação?'].map(t=>`<button type="button">${t}</button>`).join('');
+$('sug').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;say(esc(b.textContent),'u');answer(b.textContent)});
+$('leiaBtn').addEventListener('click',openChat);
+$('chatX').addEventListener('click',()=>{$('chat').classList.remove('on');$('leiaBtn').style.display=''});
+$('cform').addEventListener('submit',e=>{e.preventDefault();const v=$('cin').value.trim();if(!v)return;say(esc(v),'u');$('cin').value='';answer(v)});
+
+/* ---- agenda: .ics por evento e assinatura ---- */
+function icsText(list){
+  const st=new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z';
+  const esc=s=>s.replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,');
+  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Colegio Adventista do Parana//Manual da Familia//PT','CALSCALE:GREGORIAN',
+    ...list.flatMap(([s,e,t],i)=>['BEGIN:VEVENT','UID:cap-'+s+'-'+i+'@manualdafamilia','DTSTAMP:'+st,'DTSTART;VALUE=DATE:'+s,'DTEND;VALUE=DATE:'+e,'SUMMARY:'+esc('Colégio Adventista do Paraná: '+t),'END:VEVENT']),
+    'END:VCALENDAR'].join('\r\n');
+}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-ics]');
+  if(a){e.preventDefault();const [s,en,t]=a.dataset.ics.split('|');
+    const url=URL.createObjectURL(new Blob([icsText([[s,en,t]])],{type:'text/calendar'}));
+    const l=document.createElement('a');l.href=url;l.download='evento-'+s+'.ics';document.body.appendChild(l);l.click();l.remove();return}
+  const b=e.target.closest('[data-sub]');
+  if(b){e.preventDefault();const feed=location.host+location.pathname.replace(/[^/]*$/,'')+'calendario-2027.ics';
+    location.href=b.dataset.sub==='google'?'https://calendar.google.com/calendar/r?cid='+encodeURIComponent('webcal://'+feed):'webcal://'+feed}
+});
+
+render();route();
+}
+</script>
+</body>
+</html>

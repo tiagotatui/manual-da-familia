@@ -1,0 +1,6 @@
+/calendario-2027.ics
+  Content-Type: text/calendar; charset=utf-8
+  Cache-Control: max-age=3600
+
+/manual.json
+  Cache-Control: max-age=300
