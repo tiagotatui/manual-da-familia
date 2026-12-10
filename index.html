@@ -140,6 +140,8 @@ button{font:inherit;cursor:pointer}
 .cbox small{display:block;opacity:.75;font-weight:700;font-size:13px}
 .cbox strong{display:block;font:800 19px Montserrat,sans-serif;margin:4px 0 2px;white-space:nowrap}
 .cbox a{color:var(--gold);font-weight:700;font-size:14px}
+.indicar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:16px;padding:16px 18px;border-radius:16px;background:var(--gold);color:#071636;text-decoration:none}
+.indicar span{font-size:26px}.indicar b{font:800 18px Montserrat,sans-serif}.indicar small{flex-basis:100%;padding-left:38px;font-weight:600;opacity:.8}
 footer{background:#071636;color:#c9d4ee;font-size:14px}
 footer .wrap{padding-top:22px;padding-bottom:22px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 </style>
@@ -148,11 +150,14 @@ footer .wrap{padding-top:22px;padding-bottom:22px;display:flex;flex-wrap:wrap;ga
     <h2>Fale com o colégio</h2>
     <p class="sub">Recepção e secretaria: segunda a quinta, 7h30–12h e 13h–17h30; sexta até 17h.</p>
     <div class="cgrid">
-      <div class="cbox"><small>Atendimento geral (todos os setores)</small><strong>(44) 3236-8001</strong><a href="tel:+554432368001">Ligar</a></div>
+      <div class="cbox"><small>Secretaria</small><strong>(44) 99916-0093</strong><a href="https://wa.me/5544999160093">Abrir WhatsApp</a> · <a href="tel:+5544999160093">Ligar</a></div>
+      <div class="cbox"><small>Atendimento e financeiro</small><strong>(44) 3236-8001</strong><a href="tel:+554432368001">Ligar</a></div>
+      <div class="cbox"><small>Portaria (cadastro de placa)</small><strong>(44) 99725-0483</strong><a href="https://wa.me/5544997250483">Abrir WhatsApp</a> · <a href="tel:+5544997250483">Ligar</a></div>
       <div class="cbox"><small>SOE Anos Finais e Médio · Prof. Vinícius</small><strong>(44) 9883-0270</strong><a href="https://wa.me/554498830270">Abrir WhatsApp</a></div>
       <div class="cbox"><small>SOE Infantil e Anos Iniciais · Prof.ª Juliana</small><strong>(44) 9700-5742</strong><a href="https://wa.me/554497005742">Abrir WhatsApp</a></div>
       <div class="cbox"><small>Instagram oficial</small><strong>@colegio.fap</strong><a href="https://instagram.com/colegio.fap">Abrir perfil</a></div>
     </div>
+    <a class="indicar" href="tel:+554432368001"><span>🌱</span><b>Quero indicar um novo aluno</b><small>Ligue para o atendimento: (44) 3236-8001</small></a>
   </div>
 </section>
 <footer><div class="wrap"><span>Colégio Adventista do Paraná · Colégio FAP · Formar pessoas, transformar o mundo</span><span>Manual da Família <span class="ano">2026</span></span></div></footer>
@@ -318,7 +323,7 @@ var SCENE={
 'missao':['school','star','pin'],'pilares':['columns','globe','heart'],'educacao-adventista':['bookopen','heart','cap'],'siglas':['doc','magnifier','pencil'],
 'estrutura':['org','school','chat'],'canais':['phone','chat','heart'],'documentacao':['idcard','doc','pencil'],'horario-secretaria':['clock','doc','phone'],
 'atendimento':['chat','users','calendar'],'reuniao-pais':['users','chat','calendar'],'horario-aulas':['clock','books','cap'],'atrasos':['clock','gate','star'],
-'saidas':['gate','car','clock'],'seguranca':['shield','gate','key'],'estacionamento':['car','bus','pin'],'transporte':['bus','pin','shield'],
+'saidas':['gate','car','clock'],'seguranca':['shield','gate','key'],'laboratorio':['magnifier','shield','checklist'],'estacionamento':['car','bus','pin'],'transporte':['bus','pin','shield'],
 'material':['backpack','books','pencil'],'objetos':['magnifier','phone','backpack'],'brinquedos':['toy','star','heart'],'aniversarios':['cake','gift','star'],
 'cantina':['lunch','phone','heart'],'biblioteca':['books','bookopen','magnifier'],'biblioteca-digital':['tablet','books','star'],'visitacao':['house','heart','users'],
 'uniforme':['shirt','check','star'],'aparelhos':['phoneno','shield','books'],'saida-escola':['gate','doc','clock'],
@@ -328,7 +333,7 @@ var SCENE={
 'etica-processo':['scale','doc','chat'],'etica-biblioteca':['books','doc','idcard'],'etica-termo':['doc','pencil','check'],
 'proposta':['bookopen','cap','globe'],'habito-estudo':['books','lamp','star'],'tarefas':['checklist','pencil','laptop'],'trilha':['laptop','pin','books'],
 'calendario':['calendar','clock','star'],'avaliacao':['chart','cap','pencil'],'composicao-nota':['chart','checklist','star'],'atestados':['doc','plus','calendar'],
-'recuperacao':['chart','star','pencil'],'frequencia':['calendar','check','users'],'tecnico':['laptop','robot','star'],'bilingue':['hi','globe','star'],
+'recuperacao':['chart','star','pencil'],'frequencia':['calendar','check','users'],'inclusao':['heart','users','doc'],'tecnico':['laptop','robot','star'],'bilingue':['hi','globe','star'],
 'high-school':['cap','globe','plane'],'paaeb':['checklist','chart','pencil'],'saidas-pedagogicas':['bus','pin','star'],'intercambio':['plane','globe','pin'],
 'cursos-livres':['music','ball','star'],'administrativo-fap':['users','school','star'],'administrativo-colegio':['users','school','star'],'editorial':['doc','heart','star']
 };
@@ -449,12 +454,17 @@ const S = [
 <h3>Orientação Educacional (SOE)</h3><p>Proporciona e estimula o estreitamento do vínculo entre o aluno e todos os envolvidos no processo educacional (família, professores, funcionários e equipe técnico-pedagógica). Tem como objetivo tornar sempre mais eficiente o processo de ensino-aprendizagem.</p>
 <h3>Coordenação Disciplinar</h3><p>Zela pela convivência, pela segurança e pelo cumprimento do Código de Ética. Acompanha entradas, saídas, pontualidade e uso do uniforme, registra ocorrências e, quando necessário, convoca a família. Atua junto com o SOE, com um olhar educativo: corrigir, orientar e ajudar o estudante a crescer.</p>
 <h3>Orientação de Inclusão</h3><p>Acompanha os estudantes que precisam de um apoio diferenciado para aprender, como aqueles com necessidades educacionais específicas ou transtornos do desenvolvimento. Orienta professores sobre adaptações nas aulas e nas avaliações, organiza o planejamento individual de cada estudante e mantém diálogo próximo com a família e com os profissionais que o acompanham fora da escola, para que cada um aprenda e participe com autonomia.</p>
+<h3>Auxiliares de turma</h3><p>Todas as turmas contam com auxiliares, que apoiam o professor no dia a dia da sala, acompanham as crianças de perto e ajudam a manter um ambiente seguro e acolhedor para aprender.</p>
 <h3>Serviço Pastoral</h3><p>Zela pelos princípios estabelecidos pela Bíblia e promove a fé, incentivando os alunos a manterem um relacionamento pessoal com Deus, sendo um auxílio na escola, na família e às demais pessoas da comunidade. Atende o aspecto espiritual da vida do aluno e da família e, frequentemente, realiza aulas de Cultura Geral e/ou espiritual, com palestras ou apresentações para grupos de alunos.</p>`},
- {id:'canais',c:'comunicacao',ic:'chat',t:'Canais de comunicação',k:'telefone whatsapp app agenda instagram contato email atualizar cadastro',b:`
-<p>O atendimento escolar é feito pelo telefone comercial <span class="t">(44) 3236-8001</span>. Por ele você chega a qualquer setor da Educação Básica.</p>
+ {id:'canais',c:'comunicacao',ic:'chat',t:'Canais de comunicação',k:'telefone whatsapp app agenda instagram contato email atualizar cadastro secretaria financeiro atendimento portaria indicar novo aluno indicação',b:`
+<table class="tbl"><tbody>
+<tr><td>Secretaria<br><small>WhatsApp e ligação</small></td><td class="n"><a href="https://wa.me/5544999160093">(44) 99916-0093</a></td></tr>
+<tr><td>Atendimento e financeiro<br><small>Também para indicar um novo aluno</small></td><td class="n"><a href="tel:+554432368001">(44) 3236-8001</a></td></tr>
+<tr><td>Portaria<br><small>Cadastro de placa de veículo</small></td><td class="n"><a href="https://wa.me/5544997250483">(44) 99725-0483</a></td></tr>
+</tbody></table>
 <div class="note"><b>Importante:</b> é responsabilidade da família manter telefones e e-mail sempre atualizados na secretaria, para que a comunicação não seja interrompida.</div>
 <p>A secretaria mantém a família informada sobre eventos, comunicados, calendário e calendário de avaliações pelo grupo de WhatsApp da turma.</p>
-<h3>Outros canais</h3><ul><li>Agenda escolar</li><li>Instagram: <a href="https://instagram.com/colegio.fap">@colegio.fap</a></li></ul>`},
+<h3>Outros canais</h3><ul><li>Agenda escolar: canal exclusivo entre professores e famílias</li><li>Instagram: <a href="https://instagram.com/colegio.fap">@colegio.fap</a></li></ul>`},
  {id:'documentacao',c:'comunicacao',ic:'doc',t:'Documentos escolares',k:'histórico segunda via carteirinha comprovante matrícula portal do aluno declaração',b:`
 <ul>
 <li><b>Histórico escolar:</b> a 1ª via é gratuita. Se precisar de envio pelo correio, é cobrado o valor da postagem. A 2ª via tem valor definido pela secretaria.</li>
@@ -476,8 +486,9 @@ const S = [
 </tbody></table>
 <h3>Atendimento com professores</h3>
 <p>Os professores atendem os pais sempre acompanhados pelo SOE ou SOP, com agendamento prévio. Não é permitido que professores atendam pais nos corredores, na porta da sala ou em frente à escola.</p>`},
- {id:'reuniao-pais',c:'comunicacao',ic:'users',t:'Reunião de pais',k:'conselho participativo bimestral atestado trabalho convocação',b:`
-<p>A reunião de pais é bimestral, no conselho participativo, e é informada pelos canais de comunicação.</p>
+ {id:'reuniao-pais',c:'comunicacao',ic:'users',t:'Reunião de acompanhamento',k:'reunião de pais reunião de acompanhamento conselho participativo bimestral atestado trabalho convocação 4º bimestre estado de alerta',b:`
+<p>A Reunião de acompanhamento acontece a cada bimestre, no conselho participativo, e é informada pelos canais de comunicação.</p>
+<div class="note"><b>4º bimestre:</b> não há Reunião de acompanhamento. São convocados apenas os responsáveis dos estudantes em estado de alerta.</div>
 <p>O colégio oferece atestado para apresentar no trabalho quando a reunião coincide com o horário de serviço, para que todas as famílias possam participar.</p>
 <p>Além disso, os responsáveis podem ser convocados pelo SOE ou pela Coordenação Disciplinar para um acompanhamento mais próximo da vida escolar do estudante.</p>`},
  {id:'horario-aulas',c:'rotina',ic:'clock',t:'Horário das aulas',k:'entrada saída manhã tarde turno contraturno itinerários técnico ensino médio sexta',b:`
@@ -496,23 +507,45 @@ const S = [
 <li>Depois disso, o estudante aguarda em espaço combinado e entra na 2ª aula, ficando com falta na 1ª.</li>
 <li><b>Ed. Infantil e 1º ao 5º ano:</b> quando chegam atrasados, recebem apontamento e entram em aula imediatamente.</li>
 </ul>
-<p>A entrada após a tolerância pode ser admitida em situações especiais.</p>`},
+<p>A entrada após a tolerância pode ser admitida em situações especiais.</p>
+<div class="note"><b>Mais de 30 minutos de atraso:</b> o estudante entra pela secretaria, onde o atraso é justificado e registrado.</div>`},
  {id:'saidas',c:'rotina',ic:'route',t:'Saídas e saída antecipada',k:'buscar mais cedo liberação google forms agenda autorização internos preceptoria',b:`
 <p>A escola segue estritamente os critérios de liberação escolhidos pela família no Google Forms enviado aos pais. Do 6º ano ao Ensino Médio, o estudante pode sair sem acompanhante, desde que autorizado pelo responsável.</p>
-<p>Na saída antecipada, o estudante só é dispensado pela Coordenação Disciplinar ou pelo SOE/SOP, quando o responsável comunica pela agenda o motivo e o horário da saída.</p>
+<p>Na saída antecipada, a família deve <b>avisar previamente a secretaria, por mensagem</b>, informando o motivo e o horário. O estudante só é dispensado pela Coordenação Disciplinar ou pelo SOE/SOP.</p>
+<div class="note"><b>Transporte escolar:</b> é responsabilidade da família avisar o transportador sobre a saída antecipada.</div>
 <p>A saída antecipada de alunos internos deve ser solicitada pela preceptoria.</p>`},
- {id:'seguranca',c:'rotina',ic:'shield',t:'Segurança',k:'portão monitor placa cadastro carro leitor portaria visitantes pátio permanência monitoria 30 minutos',b:`
+ {id:'laboratorio',c:'rotina',ic:'shield',t:'Laboratório de Ciências',k:'laboratório ciências da natureza jaleco luvas calça comprida calçado fechado tênis bermuda cabelo preso vestimenta biossegurança regras dano ressarcir monitor',b:`
+<p>O Laboratório de Ciências da Natureza é usado nas aulas práticas, sempre com o professor ou o monitor do laboratório. Os estudantes nunca entram ou permanecem nele sozinhos.</p>
+<h3>Vestimenta nas aulas práticas</h3>
+<ul>
+<li><b>Calça comprida e calçado fechado</b> são obrigatórios. Bermuda e calçado aberto não são permitidos.</li>
+<li><b>Cabelos longos presos</b> durante toda a atividade.</li>
+<li><b>Jaleco e luvas</b> são fornecidos pelo colégio e obrigatórios no manuseio de produtos químicos.</li>
+</ul>
+<div class="note">Nos dias de aula prática, confira se o estudante sai de casa de calça comprida e tênis.</div>
+<h3>Regras de uso</h3>
+<ul>
+<li>É proibido comer, beber ou guardar alimentos e bebidas no laboratório.</li>
+<li>Mochilas e objetos não ficam sobre as bancadas.</li>
+<li>Nenhum aparelho ou solução pode ser usado sem autorização do responsável.</li>
+<li>Materiais e equipamentos não saem do laboratório e, ao final da aula, tudo deve ficar em ordem.</li>
+<li>As orientações do monitor devem ser seguidas prontamente.</li>
+</ul>
+<div class="note"><b>Danos:</b> estragos causados por uso incorreto são registrados e devem ser ressarcidos pela família, pelo valor atual do equipamento ou material. Os materiais das aulas práticas são custeados pelo colégio.</div>`},
+ {id:'seguranca',c:'rotina',ic:'shield',t:'Segurança',k:'portão monitor placa cadastro carro leitor portaria telefone portaria visitantes pátio permanência monitoria 30 minutos',b:`
 <ul>
 <li>Os estudantes são recebidos pelo monitor no portão e encaminhados ao pátio ou à sala.</li>
 <li>Visitantes e pais não acessam o pátio sem permissão prévia da portaria.</li>
-<li>O responsável que precisa entrar de carro no colégio deve <b>cadastrar a placa do veículo na portaria</b>, para que ela seja reconhecida pelo leitor da entrada.</li>
-<li>A permanência no colégio é restrita aos horários de aulas e atividades. Há monitoria <b>até 30 minutos antes</b> do início e <b>30 minutos depois</b> do fim das aulas. Fora disso, não é permitido permanecer.</li>
+<li>O responsável que precisa entrar de carro no colégio deve <b>cadastrar a placa do veículo na portaria</b>, para que ela seja reconhecida pelo leitor da entrada. Portaria: <a href="https://wa.me/5544997250483">(44) 99725-0483</a>.</li>
+<li><b>Horário de permanência:</b> o estudante pode chegar até <b>30 minutos antes</b> do início das aulas e deve ser buscado em até <b>30 minutos depois</b> do fim. Só nesse intervalo há monitores cuidando dos alunos; fora dele, não é permitido ficar no colégio.</li>
 </ul>`},
  {id:'estacionamento',c:'rotina',ic:'car',t:'Estacionamento e embarque',k:'ônibus corredor fila dupla embarque desembarque carro trânsito',b:`
 <ul>
 <li>Os ônibus têm exclusividade para estacionar na frente do colégio.</li>
 <li>Há um corredor sinalizado para embarque e desembarque. Nele não é permitido estacionar nem descer do carro: é uma via de fluxo direto.</li>
 <li>Não é permitido fazer fila dupla nem circular fora do corredor.</li>
+<li><b>Não ultrapasse os cones sem a autorização do segurança da entrada.</b></li>
+<li>Ensine seus filhos a andar pela faixa de pedestres, ao lado dos carros, conforme a sinalização.</li>
 <li>Os seguranças do pátio externo da FAP podem abordar quem estiver parado no espaço dos ônibus. É pela segurança dos nossos estudantes.</li>
 </ul>`},
  {id:'transporte',c:'rotina',ic:'bus',t:'Transporte escolar',k:'van transportador terceirizado',b:`
@@ -521,18 +554,18 @@ const S = [
  {id:'material',c:'rotina',ic:'bag',t:'Material escolar',k:'livros apostilas loja identificação nome uniforme etiqueta',b:`
 <ul>
 <li>Todo material deve ter nome completo e série, para facilitar a devolução em caso de perda.</li>
-<li>Todas as peças do uniforme devem ser identificadas com caneta permanente para tecido.</li>
+<li>Todas as peças do uniforme devem ser identificadas com <b>nome e sobrenome</b>, com caneta permanente para tecido.</li>
 <li>A <b>lista de materiais</b> está disponível na loja da FAP ou na secretaria escolar.</li>
 <li>Livros e apostilas são adquiridos na loja da FAP.</li>
-<li>O estudante deve ir às aulas com os livros ou apostilas.</li>
+<li>O estudante deve ir às aulas com os livros ou apostilas diariamente.</li>
 </ul>`},
  {id:'objetos',c:'rotina',ic:'tablet',t:'Objetos extraclasse',k:'celular eletrônicos fone perda achados e perdidos dinheiro valor lei federal',b:`
-<p>A escola não se responsabiliza por objetos que não fazem parte do material escolar, como brinquedos, eletrônicos, bichinhos, celulares e fones.</p>
+<p>A escola não se responsabiliza por objetos que não fazem parte do material escolar, como brinquedos, eletrônicos, bichinhos, celulares, fones e joias.</p>
 <p>Materiais escolares perdidos ficam no <b>achados e perdidos</b> até serem devolvidos aos donos.</p>
 <p>Evite que o estudante leve dinheiro além do uso diário ou objetos de valor.</p>
-<div class="note"><b>Celulares e eletrônicos:</b> o uso pelos estudantes é proibido na escola, inclusive no recreio e nos intervalos, conforme a Lei Federal nº 15.100/2025. Veja mais em Celulares e eletrônicos.</div>`},
- {id:'brinquedos',c:'rotina',ic:'gift',t:'Dia do brinquedo',k:'educação infantil dia do brinquedo proibido armas pilha barato simples',b:`
-<p>Na Educação Infantil, o dia do brinquedo é avisado pela agenda. É um momento de brincar junto, compartilhar e aprender a cuidar das coisas.</p>
+<div class="note"><b>Celulares e eletrônicos:</b> o uso pelos estudantes é proibido durante as aulas, o recreio e os intervalos (é permitido antes do sinal de entrada e depois do sinal de saída), conforme a Lei Federal nº 15.100/2025. Veja mais em Celulares e eletrônicos.</div>`},
+ {id:'brinquedos',c:'rotina',ic:'gift',t:'Dia do brinquedo',k:'educação infantil 1º ano sexta-feira dia do brinquedo proibido armas pilha barato simples',b:`
+<p>Da <b>Educação Infantil ao 1º ano</b>, o dia do brinquedo é sempre na <b>sexta-feira</b>. Nas demais turmas, a professora comunica o dia. É um momento de brincar junto, compartilhar e aprender a cuidar das coisas.</p>
 <h3>O que enviar</h3>
 <p>Prefira um brinquedo simples e de baixo custo. Assim, se ele quebrar, se perder ou for trocado entre os colegas, a perda não pesa para a criança nem para a família.</p>
 <h3>O que não enviar</h3>
@@ -557,18 +590,21 @@ const S = [
 <h3>Lanche de casa</h3>
 <p>O lanche individual é responsabilidade dos pais. Prefira opções saudáveis. Não recomendamos salgadinhos industrializados, frituras, condimentos, refrigerantes e excesso de açúcar, que prejudicam o aprendizado e causam irritabilidade, sonolência e preguiça.</p>`},
  {id:'biblioteca',c:'rotina',ic:'book',t:'Biblioteca',k:'livros empréstimo sacola leitura multa atraso devolução',b:`
-<p>A biblioteca tem materiais de leitura e apoio acadêmico em formato físico e digital.</p>
+<p>O colégio tem <b>duas bibliotecas</b>: uma para a Educação Infantil e os Anos Iniciais e outra para os Anos Finais e o Ensino Médio, com materiais de leitura e apoio acadêmico em formato físico e digital.</p>
 <ul>
 <li>Ed. Infantil e Anos Iniciais têm um horário semanal na biblioteca, para troca de livros e atividades de incentivo à leitura, como contação de histórias e encenações.</li>
 <li>Cada criança recebe uma <b>sacola da leitura</b>, que funciona como carteirinha.</li>
 <li>Em caso de atraso na devolução, a multa é enviada por e-mail ao responsável e por bilhete na sacolinha.</li>
 <li>Com pendência, o estudante não retira novos livros até regularizar.</li>
 </ul>
+<div class="note">A biblioteca dos pequenos não tem guarda-volumes: as mochilas ficam no local indicado pela equipe.</div>
+<div class="note"><b>Biblioteca digital:</b> a partir do 4º ano, os estudantes também têm acesso à plataforma <a href="#biblioteca-digital">Árvore de Livros</a>.</div>
 <div class="note">Prazos, valores de multa e regras completas estão no <b>Regulamento da Biblioteca</b>, no bloco Código de Ética.</div>`},
  {id:'biblioteca-digital',c:'rotina',ic:'tablet',t:'Biblioteca Digital Árvore',k:'árvore de livros digital voucher token audiolivro inglês',b:`
 <p>A partir do 4º ano, os alunos contam com a <b>Árvore de Livros</b>, biblioteca digital com mais de 5.000 títulos, jornais e revistas do mundo inteiro e acervo exclusivo em inglês, com audiolivros e gamificação para incentivar a leitura.</p>
 <div class="note"><b>Como acessar:</b> é só aguardar o voucher de acesso, que é enviado pela biblioteca escolar.</div>`},
- {id:'visitacao',c:'rotina',ic:'home',t:'Visitação às famílias',k:'visita professor casa',b:`
+ {id:'visitacao',c:'rotina',ic:'home',t:'Visitas que Florescem',k:'visitação visita professor casa visitas que florescem 5º ano',b:`
+<p><b>Visitas que Florescem</b> é o projeto de visitação às famílias. O propósito é que <b>100% dos alunos concluam o 5º ano tendo sido visitados por uma professora</b> nessa fase de base.</p>
 <p>A visitação aproxima professor e estudante e fortalece os laços afetivos, o que contribui para o processo pedagógico.</p>
 <ul><li>As visitas são agendadas previamente com as famílias.</li><li>Quem não se sentir à vontade pode avisar a professora para não ser incluído no programa.</li></ul>`},
  {id:'uniforme',c:'rotina',ic:'shirt',t:'Uniforme',k:'roupa tênis chinelo crocs calça camiseta agasalho casaco frio inverno',b:`
@@ -577,7 +613,7 @@ const S = [
 <li>É composto por calça, camiseta e agasalho.</li>
 <li>O calçado deve ser tênis. Não é permitido chinelo, sandália ou crocs.</li>
 <li>Não é permitido descaracterizar ou customizar o uniforme.</li>
-<li>Coloque nome legível no uniforme. O colégio não se responsabiliza em caso de perda.</li>
+<li>Coloque nome e sobrenome legíveis no uniforme. O colégio não se responsabiliza em caso de perda.</li>
 <li>Cada ausência do uniforme gera uma ocorrência.</li>
 <li>Ed. Infantil: recomendamos mandar uma troca de roupa para emergências. A escola não tem reserva.</li>
 </ul>
@@ -590,12 +626,13 @@ const S = [
 <p>Conforme a <b>Lei Federal nº 15.100, de 13 de janeiro de 2025</b>, é proibido aos estudantes usar celulares e outros aparelhos eletrônicos portáteis pessoais durante as aulas, o recreio e os intervalos.</p>
 <ul>
 <li>O uso só é permitido para fins pedagógicos, com orientação do professor.</li>
+<li>Antes do sinal de entrada e depois do sinal de saída, o uso é permitido.</li>
 <li>A lei também prevê exceções para acessibilidade, condições de saúde e situações de perigo, necessidade ou força maior.</li>
 </ul>
 <p>O colégio não se responsabiliza por perda ou dano de aparelhos como celulares, tablets, fones e games trazidos pelo estudante.</p>`},
  {id:'saida-escola',c:'rotina',ic:'route',t:'Saída da escola',k:'buscar antes autorização direção por escrito telefone assinatura',b:`
 <p>O estudante só deixa a escola após o término da última aula, conforme os critérios de liberação informados pela família no Google Forms.</p>
-<p>Para a saída antecipada, o responsável deve avisar pela agenda o motivo e o horário. A liberação é feita somente pela Coordenação Disciplinar ou pelo SOE/SOP.</p>
+<p>Para a saída antecipada, a família deve avisar previamente a secretaria, por mensagem, o motivo e o horário. A liberação é feita somente pela Coordenação Disciplinar ou pelo SOE/SOP. Se o estudante usa transporte escolar, a família também deve avisar o transportador.</p>
 <div class="note">O estudante que falsificar a assinatura dos responsáveis estará sujeito às medidas disciplinares.</div>`},
  {id:'etica-direitos-estudante',c:'etica',ic:'check',t:'Direitos do estudante',k:'direitos aluno revisão de prova avaliação documentos transferência educação física dispensa atestado',b:`
 <p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
@@ -692,7 +729,16 @@ const S = [
 <li>Ter acesso a esclarecimentos sobre os planos educacionais e demais assuntos pertinentes à atividade escolar.</li>
 <li>Obter documentos relativos à vida acadêmica do estudante, tais como histórico escolar, boletim, parecer descritivo, termo de transferência e atestado de vagas, ressalvados os relatórios e demais documentos internos da Unidade Escolar cuja divulgação seja vedada.</li>
 <li>Ser informado sobre a Proposta Pedagógica da Unidade Escolar e o desempenho alcançado pelo estudante no seu processo de aprendizagem.</li>
-</ol>`},
+</ol>
+<h3>Compromisso do Colégio FAP: ao ingressar no colégio</h3>
+<p>Toda família que chega ao colégio recebe as informações necessárias para começar bem:</p>
+<ul>
+<li>Acesso ao grupo de WhatsApp da turma</li>
+<li>Calendário escolar</li>
+<li>Lista de materiais</li>
+<li>Datas importantes, como a volta às aulas</li>
+<li>Manual da Família</li>
+</ul>`},
  {id:'etica-deveres-pais',c:'etica',ic:'check',t:'Deveres dos pais e responsáveis',k:'deveres pais responsáveis reuniões buscar horário multa terceiros autorização mensalidade anuidade inadimplência médico especialista reforço recuperação',b:`
 <p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
 <h3>Constituem deveres dos pais e/ou responsáveis</h3>
@@ -723,7 +769,9 @@ const S = [
 <li>Tirar/realizar ou compartilhar fotos, gravações de áudio e/ou vídeo, emitir comentários desairosos, publicar conteúdo ofensivo na internet ou praticar qualquer conduta no ambiente escolar que viole a imagem, a honra e/ou a integridade moral de estudantes, professores, colaboradores e da Instituição, sob pena de adoção das medidas judiciais cabíveis.</li>
 <li>Praticar atos de bullying ou cyberbullying contra estudantes, professores, colaboradores e administradores, mediante a adoção de apelidos pejorativos, xingamentos, práticas discriminatórias ou quaisquer outras atitudes que exponham as pessoas a situações embaraçosas, vexatórias e de constrangimento, na instituição ou fora dela, ou ainda em ambientes virtuais.</li>
 <li>Distribuir e/ou veicular qualquer tipo de informação ou publicação, dentro ou fora da Unidade Escolar e mesmo através da internet, que envolva o nome da escola, da Educação Adventista, de estudantes, professores, colaboradores ou administradores, sem prévia e expressa autorização da administração escolar.</li>
-</ol>`},
+</ol>
+<h3>Orientação do Colégio FAP: grupos de WhatsApp</h3>
+<p>Nos grupos de WhatsApp de pais em que não há participação da administração escolar, as mesmas regras de respeito valem. Evite expor estudantes, professores ou colaboradores, espalhar boatos ou tratar ali de problemas da escola. Dúvidas e reclamações devem ser levadas diretamente à secretaria, ao SOE ou ao SOP, que podem resolver de verdade.</p>`},
  {id:'etica-faltas-graves',c:'etica',ic:'scale',t:'Faltas ou ocorrências disciplinares graves',k:'falta grave ocorrência grave falsificar assinatura drogas armas brigas reincidência desrespeito sair sem permissão',b:`
 <p class="note">Texto oficial do Código de Ética e Regulamento da Biblioteca 2026 da Educação Adventista.</p>
 <h3>São consideradas faltas ou ocorrências disciplinares graves, dentre outras:</h3>
@@ -863,6 +911,7 @@ const S = [
 <p>Tarefas e trabalhos são parte essencial da aprendizagem e compõem a nota bimestral. Mais do que cumprir uma obrigação, eles ensinam o estudante a se organizar, a pesquisar, a persistir diante da dificuldade e a assumir a responsabilidade pelo que produz.</p>
 <h3>Critérios de avaliação</h3>
 <p>Todo trabalho é avaliado por <b>autoria, originalidade, asseio e dedicação</b>. Plágio e cola anulam a atividade, sem direito a reposição.</p>
+<div class="note"><b>Perdeu a data?</b> Trabalhos não entregues na data marcada podem ser entregues até o dia da superação/recuperação do componente curricular.</div>
 <h3>Inteligência artificial</h3>
 <p>A inteligência artificial é uma das ferramentas mais poderosas do nosso tempo, e a Educação Adventista acredita na tecnologia a serviço da formação. Por isso, queremos que nossos estudantes aprendam a usá-la com inteligência, ética e honestidade.</p>
 <ul>
@@ -931,6 +980,7 @@ const S = [
 <tr><td><b>Média bimestral</b></td><td class="n">10,0</td><td class="n">10</td></tr>
 </tbody></table>
 <p><small>*A superação/recuperação tem o mesmo valor e peso da prova bimestral (10,0 e peso 4). Prevalece a maior nota entre as duas.</small></p>
+<div class="note">A <b>avaliação formativa</b> faz parte da nota apenas nos <b>Anos Finais (6º ao 9º ano) e no Ensino Médio</b>.</div>
 <h3>O que é a avaliação formativa?</h3>
 <p>É uma avaliação de <b>uma única questão</b>, construída a partir de um problema real ou próximo da realidade do estudante. Em vez de apenas lembrar o conteúdo, ele precisa <b>analisar a situação, propor uma solução e defender a sua resposta</b> com o que aprendeu nas aulas.</p>
 <p>Ela segue a metodologia da Aprendizagem Baseada em Problemas (PBL, na sigla em inglês) e avalia aquilo que mais importa para a vida: raciocínio, argumentação, criatividade e capacidade de aplicar o conhecimento. Não há uma única resposta decorada; vale a qualidade do pensamento.</p>
@@ -940,22 +990,53 @@ const S = [
 <ul>
 <li><b>Doença:</b> apresentar ao SOE o atestado médico em até <b>48 horas</b> após a volta às aulas.</li>
 <li><b>Luto familiar:</b> apresentar justificativa por escrito ao SOE em até <b>48 horas</b> após a volta às aulas.</li>
-</ul>`},
- {id:'recuperacao',c:'aprendizagem',ic:'redo',t:'Recuperação',k:'recuperação paralela bimestral superação redação reescrita nota maior',b:`
+</ul>
+<div class="note">O atestado justifica a falta, mas não a abona. Veja Frequência mínima.</div>`},
+ {id:'recuperacao',c:'aprendizagem',ic:'redo',t:'Recuperação',k:'recuperação paralela bimestral superação redação produção textual reescrita nota maior',b:`
 <p>Todos os estudantes participam da recuperação, que acontece ao longo do bimestre como oportunidade de revisar, recuperar e superar a aprendizagem e a nota.</p>
 <ul>
 <li>A recuperação tem o mesmo valor da avaliação bimestral, e <b>prevalece a maior nota</b>.</li>
 <li>É feita por bimestre, não ao fim do ano: são quatro chances de recuperar, em vez de uma só.</li>
 <li>Organizada por componente curricular.</li>
-<li><b>Redação:</b> reescrita de uma das propostas do bimestre, indicada pelo professor.</li>
+<li><b>Redação/Produção textual:</b> reescrita de uma das propostas do bimestre, indicada pelo professor.</li>
 <li><b>Arte, Ensino Religioso e Educação Física:</b> feita em aula, no dia marcado pelo professor.</li>
 </ul>`},
- {id:'frequencia',c:'aprendizagem',ic:'check',t:'Frequência mínima',k:'faltas presença 75% 60% abono justificada',b:`
+ {id:'frequencia',c:'aprendizagem',ic:'check',t:'Frequência mínima',k:'faltas presença 75% 60% abono justificada atestado conselho tutelar faltas consecutivas avisar soe',b:`
 <table class="tbl"><tbody>
 <tr><td>Educação Infantil</td><td class="n">mínimo 60% dos dias letivos</td></tr>
 <tr><td>Ensino Fundamental e Médio</td><td class="n">mínimo 75% dos dias letivos</td></tr>
 </tbody></table>
-<div class="note">Faltas justificadas não são abonadas. A justificativa apenas garante acesso às atividades pedagógicas.</div>`},
+<div class="note">O atestado médico <b>justifica</b> a falta, mas <b>não a abona</b>: ela continua contando na frequência. A justificativa apenas garante acesso às atividades pedagógicas.</div>
+<h3>Quando o estudante faltar</h3>
+<ul>
+<li>Avise o <b>SOE</b> sempre que o estudante precisar faltar.</li>
+<li>Após <b>3 faltas consecutivas sem aviso</b>, o colégio aciona o <b>Conselho Tutelar</b>, como prevê a legislação de proteção à criança e ao adolescente.</li>
+</ul>`},
+ {id:'inclusao',c:'aprendizagem',ic:'heart',t:'Acompanhamento inclusivo',k:'inclusão inclusivo laudo relatório pei plano educacional individualizado adaptação avaliação adaptada especialista oftalmologista otorrino audiometria tpac processamento auditivo wisc fonoaudiólogo psicólogo neuropsicológica',b:`
+<p>Cada estudante aprende de um jeito. A Orientação de Inclusão, junto com o SOP, o SOE e os professores, acompanha os estudantes que precisam de um apoio diferenciado para aprender e participar com autonomia.</p>
+<h3>Documentação</h3>
+<ul>
+<li>Entregue na secretaria ou ao SOE os <b>laudos e relatórios</b> dos profissionais que acompanham o estudante (médicos, psicólogos, fonoaudiólogos e outros), sempre atualizados.</li>
+<li>Com base nesses documentos e na observação em sala, a escola elabora o <b>Plano Educacional Individualizado (PEI)</b>, com os objetivos e os apoios de cada estudante.</li>
+<li>O PEI é apresentado e conversado com a família, e revisto ao longo do ano.</li>
+</ul>
+<h3>Adaptações</h3>
+<ul>
+<li><b>Nas aulas:</b> organização do espaço, materiais de apoio, tempo diferenciado e estratégias pensadas para o jeito de aprender do estudante.</li>
+<li><b>Nas avaliações:</b> provas adaptadas, enunciados mais curtos, leitura assistida, tempo estendido ou outro formato, conforme o PEI.</li>
+<li>As adaptações garantem o acesso à aprendizagem. Os objetivos continuam sendo o crescimento e a autonomia do estudante.</li>
+</ul>
+<h3>Avaliações com especialistas</h3>
+<p>Quando o colégio percebe uma dificuldade persistente, pode solicitar à família uma avaliação com especialista. Algumas das mais comuns:</p>
+<ul>
+<li><b>Oftalmologista:</b> avalia a visão. Dificuldade para enxergar o quadro ou ler pode parecer falta de atenção.</li>
+<li><b>Otorrinolaringologista e audiometria:</b> avaliam a audição e a saúde de ouvido, nariz e garganta.</li>
+<li><b>TPAC (Teste de Processamento Auditivo Central):</b> verifica como o cérebro entende o que o ouvido escuta. Indicado quando a criança ouve bem, mas tem dificuldade de compreender, prestar atenção ou seguir instruções faladas.</li>
+<li><b>WISC (Escala Wechsler de Inteligência para Crianças):</b> teste aplicado por psicólogo ou neuropsicólogo que mostra como o estudante raciocina, memoriza e processa informações, apontando pontos fortes e dificuldades.</li>
+<li><b>Fonoaudiólogo:</b> avalia fala, linguagem, leitura e escrita.</li>
+<li><b>Psicólogo:</b> avalia e acompanha aspectos emocionais e de comportamento que interferem na aprendizagem e na convivência.</li>
+</ul>
+<div class="note">Atender à solicitação de avaliação dentro do prazo combinado é um dever da família previsto no Código de Ética. Quanto antes, melhor: o diagnóstico cedo faz toda a diferença.</div>`},
  {id:'tecnico',c:'programas',ic:'code',t:'Técnico em Informática',k:'curso técnico integrado ensino médio tecnologia programação redes laboratório maker robótica competições mercado de trabalho',b:`
 <p>A tecnologia está presente em todas as profissões, e o mercado procura cada vez mais pessoas que saibam criar, programar e resolver problemas com ela. Pensando nisso, desde 2024 o Colégio Adventista do Paraná oferece o <b>curso Técnico em Informática integrado ao Ensino Médio</b>: o estudante conclui o Ensino Médio já com uma formação técnica reconhecida, pronto para o mercado de trabalho, para a universidade ou para empreender.</p>
 <h3>O que o estudante aprende</h3>
@@ -976,6 +1057,7 @@ const S = [
 <p>As aulas são em imersão no inglês: apresentações, textos e interações em classe, vivenciando a cultura norte-americana.</p>`},
  {id:'paaeb',c:'programas',ic:'chart',t:'PAAEB',k:'avaliação da rede 5º ano 9º ano 2º ano médio diagnóstico',b:`
 <p>Programa de Avaliação da Educação Básica da Rede Adventista. Oferece um diagnóstico em Língua Portuguesa (leitura e interpretação) e Matemática (resolução de problemas).</p>
+<p><b>Objetivo:</b> acompanhar a aprendizagem dos estudantes e a qualidade do ensino em toda a rede. Os resultados mostram o que já foi bem aprendido e o que precisa ser reforçado, e ajudam escola e professores a planejar ações para que cada estudante avance.</p>
 <ul>
 <li>Fazem a prova: 5º ano, 9º ano e 2º ano do Ensino Médio (este também em Geografia, História, Física, Química e Biologia).</li>
 <li>Uma vez por ano, no horário de aula. O período de 2027 será comunicado aos alunos e às famílias.</li>
@@ -993,7 +1075,7 @@ const S = [
 <p>21 opções de cursos de instrumentos, canto, musicalização infantil e percepção musical, além de banda sinfônica e mais de 300 vozes em coros como Canto Jovem, Novo Canto, Coral do SALT, Coral Infantil e Expressão de Vida.</p>
 <p>WhatsApp: <a href="https://wa.me/554432368096">(44) 3236-8096</a></p>
 <h3>Atlética · Escola de Esportes</h3>
-<p>Aulas em diversas modalidades esportivas.</p>
+<p>Modalidades: <b>futsal, vôlei, natação, ginástica rítmica e basquete</b>.</p>
 <p>WhatsApp: <a href="https://wa.me/5544997003512">(44) 99700-3512</a></p>`}
 ];
 const QUICK = ['horario-aulas','uniforme','atrasos','cantina','avaliacao','atendimento'];
@@ -1034,7 +1116,7 @@ function render(){
   if(terms.length) items.sort((a,b)=>(norm(b.t+b.k).includes(terms[0])?1:0)-(norm(a.t+a.k).includes(terms[0])?1:0));
   $('status').textContent=terms.length?`${items.length} ${items.length===1?'resultado':'resultados'} para “${raw}”`:`${items.length} temas no manual`;
   const card=s=>`<button class="card" data-id="${s.id}"><div class="th">${thumb(s)}</div><div class="cb"><b>${s.t}</b><span>${snippet(s,terms)}</span></div></button>`;
-  if(!items.length){$('list').innerHTML=`<div class="empty">Nada encontrado. Tente outra palavra, como “prova”, “horário” ou “uniforme”, ou fale com a secretaria: (44) 3236-8001.</div>`;return}
+  if(!items.length){$('list').innerHTML=`<div class="empty">Nada encontrado. Tente outra palavra, como “prova”, “horário” ou “uniforme”, ou fale com a secretaria: (44) 99916-0093.</div>`;return}
   if(terms.length||cat!=='todos'){$('list').innerHTML=`<div class="grid">${items.map(card).join('')}</div>`;return}
   $('list').innerHTML=CATS.map(c=>{const g=items.filter(s=>s.c===c.id);return g.length?`<section class="grp"><h2>${c.t} <i>${g.length} temas</i></h2><div class="grid">${g.map(card).join('')}</div></section>`:''}).join('');
 }
@@ -1081,7 +1163,7 @@ function leia(html,pose){
   msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d;
 }
 const hist=[];
-const SEC='Para essa dúvida, fale com a secretaria: <b class="t">(44) 3236-8001</b><br><a href="tel:+554432368001">Ligar para a secretaria</a>';
+const SEC='Para essa dúvida, fale com a secretaria: <b class="t">(44) 99916-0093</b><br><a href="https://wa.me/5544999160093">Chamar a secretaria no WhatsApp</a>';
 const fmt=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
 function localAnswer(q,think){
   think.remove();
